@@ -13,7 +13,7 @@
 
 **Endeavor (Esforços)**: Esta área de preocupação representa tudo relativo a equipe e a maneira como eles realizam seu trabalho.
 
-<a href="https://github.com/lucascampello/EGG/wiki/Kernel/_edit#areas-of-concern-%C3%A1reas-de-interesses"> :arrow_up_small: Voltar ao Início do Tópico </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Kernel/areas-of-concern-%C3%A1reas-de-interesses"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
 
@@ -38,5 +38,5 @@
 
 **Team (Equipe):** Grupo de pessoas responsáveis pelo desenvolvimento, manutenção, entrega ou suporte de um sistema de software.
 
-<a href="https://github.com/lucascampello/EGG/wiki/Kernel/_edit#alphas-alfas"> :arrow_up_small: Voltar ao Início do Tópico </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Kernel/alphas-alfas"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
