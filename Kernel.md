@@ -3,7 +3,7 @@
 ## Areas of Concern (Áreas de Interesses)
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/667f242b-5733-4382-a695-dcb6b260daac" alt="Áreas de Interesses" width="40%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/667f242b-5733-4382-a695-dcb6b260daac" alt="Áreas de Interesses" width="45%"> <br />
     <b>Figura 1: Áreas de Interesse</b>
 </p>
 
@@ -21,7 +21,7 @@
 
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/662a4be5-4c42-4bd4-a8af-137844d61777" alt="Alphas (Alfas)" width="50%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/662a4be5-4c42-4bd4-a8af-137844d61777" alt="Alphas (Alfas)" width="80%"> <br />
     <b>Figura 2: Alfas</b>
 </p>
 
