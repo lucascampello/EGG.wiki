@@ -17,7 +17,6 @@
 
 ## Kernel (Kernel)
 
-### Kernel
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/6c029baa-a137-4483-a85a-d13c8cb3551e" width="30%" alt=""> <br/>
  <b> Figura X : Representação visual da Linguagem para o elemento Alfa </b>
