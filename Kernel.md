@@ -59,3 +59,15 @@
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+
+***
+
+## Activity Spaces (Espaços de Atividade)
+
+<p align="center">
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/f9db0d0d-1ab6-4d72-bdbb-1bf3b8bee4ce" alt="Activity Spaces (Espaços de Atividade)" width="60%"> <br />
+    <b>Figura X: Espaços de Atividade</b>
+</p>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+***
