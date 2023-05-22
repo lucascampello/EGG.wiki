@@ -42,6 +42,20 @@
 ## Alpha States (Estados Alfas)
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alphas (Alfas)" width="80%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alpha States (Estados Alfa)" width="80%"> <br />
     <b>Figura X: Estados Alfas</b>
 </p>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+***
+
+## Competencies (Competências)
+
+
+
+<p align="center">
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/a069d7dc-7aa6-42a8-bdc0-5b93af15110b" alt="Competencies (Competências)" width="60%"> <br />
+    <b>Figura X: Competências</b>
+</p>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
