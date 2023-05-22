@@ -3,7 +3,7 @@
 ## Areas of Concern (Áreas de Interesses)
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/667f242b-5733-4382-a695-dcb6b260daac" alt="Áreas de Interesses" width="45%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/2854695e-f423-41d3-a001-66c8d606a1e0" alt="Áreas de Interesses" width="45%"> <br />
     <b>Figura 1: Áreas de Interesse</b>
 </p>
 
