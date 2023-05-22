@@ -23,3 +23,19 @@
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
+
+## States (Estados)
+
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/8f0d6510-1a14-4f53-808b-511b8acb463f" width="20%" alt=""> <br/>
+ <b> Figura X : Representação visual da Linguagem para um estado </b>
+</p>
+
+### Associação entre Estados
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/5de05751-1d9d-4c9d-8299-0f88cd4f0bfa" width="20%" alt=""> <br/>
+ <b> Figura X : Representação visual da Linguagem para associações de estados </b>
+</p>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
+***
