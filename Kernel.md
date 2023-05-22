@@ -19,12 +19,10 @@
 
 ## Alphas (Alfas)
 
-
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/662a4be5-4c42-4bd4-a8af-137844d61777" alt="Alphas (Alfas)" width="80%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/9986cfc1-ed1f-45e4-9b26-d6abcf8c8cdf" alt="Alphas (Alfas)" width="80%"> <br />
     <b>Figura 2: Alfas</b>
 </p>
-
 
 **Stakeholder (Parte Interessada):** São as pessoas, grupos ou organizações que afetam ou são afetados por um sistema de software.
 
@@ -40,3 +38,10 @@
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
+
+## Alpha States (Estados Alfas)
+
+<p align="center">
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alphas (Alfas)" width="80%"> <br />
+    <b>Figura X: Estados Alfas</b>
+</p>
