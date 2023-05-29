@@ -148,25 +148,42 @@ Na área de interesse do esforço a equipe deve ser formada e desenvolver o trab
 
 ***
 
-## Alpha States (Estados Alfas)
+## Competencies (Competências)
+
+As competências complementam os Alfas e os espaços de atividades fornecendo uma visão dos principais recursos necessários para realizar o trabalho de engenharia de software.
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alpha States (Estados Alfa)" width="80%"> <br />
-    <b>Figura X: Estados Alfas</b>
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/a069d7dc-7aa6-42a8-bdc0-5b93af15110b" alt="Competencies (Competências)" width="60%"> <br />
+    <b>Figura X: Competências</b>
 </p>
+
+Na área de interesse do cliente a equipe deve ser capaz de demonstrar uma compreensão clara do negócio e aspectos técnicos de seu domínio e têm a capacidade de comunicar com precisão os pontos de vista de suas partes interessadas. Esse requer que as seguintes competências estejam disponíveis para a equipe:
+
+* **Stakeholder Representation (Representação das Partes Interessadas)**: Esta competência encapsula a capacidade de reunir, comunicar e equilibrar as necessidades de outras partes interessadas e representar com precisão seus pontos de vista.
+
+Na área de interesse da solução a equipe deve ser capaz de capturar e analisar os requisitos e construir e operar um sistema de software que os atenda. Isso requer que as seguintes competências estejam disponíveis para a equipe:
+
+* **Analysis (Análise)**: Esta competência encapsula a capacidade de compreender as oportunidades e as necessidades das partes interessadas relacionadas e transformá-las em um conjunto de requisitos acordado e consistente.
+
+* **Development (Desenvolvimento)**: Esta competência engloba a capacidade de projetar e programar sistemas de software eficazes seguindo os padrões e normas acordados pela equipe.
+
+* **Test (Teste)**: Esta competência engloba a capacidade de testar um sistema, verificando se ele é utilizável e se atende aos requisitos.
+
+Na área de interesse do esforço a equipe deve ser capaz de se organizar e gerenciar sua carga de trabalho. Isso requer que as seguintes competências estejam disponíveis para a equipe:
+
+* **Leadership (Liderança)**: Esta competência permite a uma pessoa inspirar e motivar um grupo de pessoas para alcançar uma conclusão bem-sucedida de seu trabalho e atingir seus objetivos.
+
+* **Management (Gestão)**: Esta competência engloba a capacidade de coordenar, planejar e acompanhar o trabalho realizado por uma equipe.
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 
 ***
 
-
-## Competencies (Competências)
-
-
+## Alpha States (Estados Alfas)
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/a069d7dc-7aa6-42a8-bdc0-5b93af15110b" alt="Competencies (Competências)" width="60%"> <br />
-    <b>Figura X: Competências</b>
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alpha States (Estados Alfa)" width="80%"> <br />
+    <b>Figura X: Estados Alfas</b>
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
