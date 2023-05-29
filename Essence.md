@@ -1,5 +1,3 @@
-asd
-
 # Kernel 
 
 ## Areas of Concern (Áreas de Interesses)
@@ -53,17 +51,31 @@ Associação dos Requisitos:
 
 **Software System (Sistema de Software):** Um sistema composto de software, hardware e dados que fornece seu valor principal pela execução do software.
 
-* _ _ () - 
-* _ _ () - 
-* _ _ () - 
+Associação do Sistema de Software:
 
+* _helps to address > Opportunity_ (ajuda a abordar > Oportunidade) - O sistema de software ajuda a abordar a oportunidade.
 
-**Work (Trabalho):** Atividades que envolvem esforço mental ou físico realizados para atingir um resultado.
+* _fulfills > Requirements_ (preenche > Requisitos) - Os Sistemas de Software atendem aos Requisitos.
 
-* _ _ () - 
-* _ _ () - 
-* _ _ () - 
 **Team (Equipe):** Grupo de pessoas responsáveis pelo desenvolvimento, manutenção, entrega ou suporte de um sistema de software.
+Associação da Equipe:
+
+* _produces > Software System_ (produz > Sistema de Software) - Equipe produz sistema de software.
+
+* _performs and plans > Work_ (executa e planeja > Trabalho) - A equipe executa e planeja o trabalho.
+
+* _applies > Way-of-Working_ (aplica > Método de Trabalho) - A equipe aplica o método de trabalho.
+ 
+**Work (Trabalho):** Atividades que envolvem esforço mental ou físico realizados para atingir um resultado.
+Associação do Trabalho:
+
+* _updates and changes > Software System_ (Atualiza e Muda > Sistema de Software) - Atualizações de trabalho e alterações no sistema de software.
+
+* _set up to address > Opportunity_ (Organiza > Oportunidade) - Trabalha para organizar a abordagem da oportunidade.
+
+
+**Way of Working (Método de Trabalho)**: 
+Associação do Método de Trabalho:
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
