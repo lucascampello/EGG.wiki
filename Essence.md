@@ -1,6 +1,12 @@
 # Kernel 
 
 ## Areas of Concern (Áreas de Interesses)
+O Kernel é organizado em três áreas distintas de interesse, cada uma focando em um aspecto específico da engenharia de software.
+
+Ao longo dos diagramas no corpo da especificação do kernel, as três áreas de interesse são distinguidas com códigos de cores diferentes, 
+onde verde representa o cliente, amarelo a solução e azul o esforço. As cores facilitarão a compreensão e rastreamento de qual área de 
+interesse possui quais Alfas e Espaços de Atividade. Também adicionamos rótulos textuais para que o leitor não precise confiar totalmente nos códigos de 
+cores.
 
 <p align="center">
     <img src="https://github.com/lucascampello/EGG/assets/19650956/2854695e-f423-41d3-a001-66c8d606a1e0" alt="Áreas de Interesses" width="45%"> <br />
@@ -16,9 +22,18 @@
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
-
 ## Alphas (Alfas)
+ Por definição o papel dos Alfas são: 
 
+1. Capturar os principais conceitos envolvidos na engenharia de software;
+2. Permitir que o progresso e a integridade de qualquer empreendimento de engenharia de software seja rastreados e avaliados;
+3. Fornecer o terreno comum para a definição de métodos e práticas de engenharia de software;
+
+Os Alphas não devem ser vistos como uma partição física de seu empreendimento ou apenas como produtos de trabalho abstratos. Em vez disso, representam indicadores críticos das coisas que são mais importantes para monitorar e progredir. Por exemplo, os membros da equipe, embora façam parte do Alfa Team, também são Stakeholders e, portanto, também podem fazer parte do Alfa Stakeholders. 
+
+Observe que os Alfas são agnósticos em relação às suas práticas e métodos escolhidos. 
+
+Cada um dos Alphas tem um pequeno conjunto de estados predefinidos que são usados ao avaliar o progresso e a saúde do projeto. 
 <p align="center">
     <img src="https://github.com/lucascampello/EGG/assets/19650956/9986cfc1-ed1f-45e4-9b26-d6abcf8c8cdf" alt="Alphas (Alfas)" width="80%"> <br />
     <b>Figura 2: Alfas</b>
@@ -91,6 +106,7 @@ Associação do Método de Trabalho:
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+
 ***
 
 ## Competencies (Competências)
