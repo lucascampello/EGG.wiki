@@ -19,4 +19,10 @@
          <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#competencies-compet%C3%AAncias">Competências</a></li>
      </ul>
   </li>
-  
+  <li>
+    <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> Linguagem </a>
+           <ul>
+                <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#alphas-alfas">Alfas</a></li>
+           </ul>
+  </li>
+</ol>  
