@@ -74,8 +74,11 @@ Associação do Trabalho:
 * _set up to address > Opportunity_ (Organiza > Oportunidade) - Trabalha para organizar a abordagem da oportunidade.
 
 
-**Way of Working (Método de Trabalho)**: 
+**Way of Working (Método de Trabalho)**: O conjunto personalizado de práticas e ferramentas usadas por uma equipe para orientar e apoiar seu trabalho.
+
 Associação do Método de Trabalho:
+
+* _guides > Work_ (Guia > Trabalho) - Método de Trabalho orienta o trabalho.
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
