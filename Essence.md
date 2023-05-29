@@ -28,14 +28,41 @@ asd
 
 **Stakeholder (Parte Interessada):** São as pessoas, grupos ou organizações que afetam ou são afetados por um sistema de software.
 
+Associação das Partes Interessadas:
+
+* _provide > Opportunity_ (Fornecer > Oportunidade) - As partes interessadas fornecem oportunidade.
+
+* _support > Team_ (Suporte > Equipe) - Equipe de suporte às partes interessadas.
+
+* _demand > Requirements_ (Demanda > Requisitos) - Os Stakeholders exigem Requisitos.
+
+* _use and consume > Software System_ (Usa e Consome > O Sistema) - As partes interessadas usam e consomem o sistema de software.
+
+
 **Opportunity (Oportunidade):** Conjunto de circunstâncias que torna apropriado o desenvolvimento ou alteração de um sistema de software.
+
+Associação da Oportunidade:
+
+* _focuses > Requirements_ (Focos > Requisitos) - Oportunidade enfoca Requisitos.
 
 **Requirements (Requisitos):** O que o sistema de software deve fazer para abordar a oportunidade e satisfazer os stakeholders.
 
+Associação dos Requisitos:
+
+* _scopes and constrains > Work_ (escopos e restrições > Trabalho) - O escopo dos Requisitos e restringe o Trabalho.
+
 **Software System (Sistema de Software):** Um sistema composto de software, hardware e dados que fornece seu valor principal pela execução do software.
+
+* _ _ () - 
+* _ _ () - 
+* _ _ () - 
+
 
 **Work (Trabalho):** Atividades que envolvem esforço mental ou físico realizados para atingir um resultado.
 
+* _ _ () - 
+* _ _ () - 
+* _ _ () - 
 **Team (Equipe):** Grupo de pessoas responsáveis pelo desenvolvimento, manutenção, entrega ou suporte de um sistema de software.
 
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
