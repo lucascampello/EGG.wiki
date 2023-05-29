@@ -155,7 +155,7 @@ Cada competência tem cinco níveis de realização padrão em todas as competê
     <td> Descrição </td>
   </tr>
   <tr>
-    <td> 1 - Assists (Assistente) </td>
+    <td> 1- Assists (Assistente) </td>
     <td> 
         Demonstra uma compreensão básica dos conceitos envolvidos e pode seguir instruções. <br />
         A seguir, descrevem-se as características de um indivíduo de Nível 1:
@@ -168,7 +168,7 @@ Cada competência tem cinco níveis de realização padrão em todas as competê
     </td>
   </tr>
   <tr>
-    <td> 2 - Applies (Executor) </td>
+    <td> 2- Applies (Executor) </td>
     <td> 
         Capaz de aplicar os conceitos em contextos simples, aplicando rotineiramente a experiência adquirida até o momento.<br />
         A seguir, descrevem-se as características de um indivíduo de Nível 2:
@@ -182,7 +182,7 @@ Cada competência tem cinco níveis de realização padrão em todas as competê
     </td>
   </tr>
   <tr>
-    <td> 3 - Masters (Mestre) </td>
+    <td> 3- Masters (Mestre) </td>
     <td> 
         Capaz de aplicar os conceitos na maioria dos contextos e tem experiência para trabalhar sem supervisão.<br />
         A seguir, descrevem-se as características de um indivíduo de Nível 3:
@@ -193,6 +193,31 @@ Cada competência tem cinco níveis de realização padrão em todas as competê
              <li>É capaz de dar e receber feedback construtivo.</li>
              <li>Conhece os limites de sua capacidade e quando recorrer a conselhos de especialistas.</li>
              <li>Trabalha em nível profissional com pouca ou nenhuma orientação.</li>
+         </ul>
+    </td>
+  </tr>
+  <tr>
+    <td> 4- Adapts (Adaptado) </td>
+    <td>Capaz de julgar quando e como aplicar os conceitos a contextos mais complexos. Pode possibilitar que outros apliquem os conceitos. <br />
+        A seguir, descrevem-se as características de um indivíduo de Nível 4:
+         <ul>  
+             <li>É capaz de satisfazer demandas e requisitos de trabalho complexos.</li>
+             <li>É capaz de se comunicar com outras pessoas que trabalham fora do domínio.</li>
+             <li>Pode orientar e ajudar outras pessoas que trabalham no domínio.</li>
+             <li>É capaz de adaptar sua maneira de trabalhar para trabalhar bem com os outros, dentro e fora de seu domínio.</li>
+         </ul>
+    </td>
+  </tr>
+  <tr>
+    <td> 5- Innovates (Inovado) </td>
+    <td> Um especialista reconhecido, capaz de estender os conceitos a novos contextos e inspirar outros.<br />
+        A seguir, descrevem-se as características de um indivíduo de Nível 5:
+         <ul>  
+             <li>Tem muitos anos de experiência e está atualizado sobre o que está acontecendo no domínio.</li>
+             <li>É reconhecido como um especialista por seus pares.</li>
+             <li>Apoia os outros no trabalho em problemas complexos.</li>
+             <li>Sabe quando inovar ou fazer algo diferente e quando seguir o procedimento normal.</li>
+             <li>Desenvolve soluções inovadoras e eficazes para os desafios atuais no domínio.</li>
          </ul>
     </td>
   </tr>
