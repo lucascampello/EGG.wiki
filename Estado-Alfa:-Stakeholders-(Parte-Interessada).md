@@ -24,7 +24,7 @@
 </table>
 
 
-* **Represented (Representado)**: Representados Os mecanismos de envolvimento das partes interessadas estão acordados e os representantes das partes interessadas foram nomeados.
+* **Represented (Representado)**: Os mecanismos para envolver as partes interessadas são acordados e os representantes das partes interessadas foram nomeados
 <table>
   <tr>
     <td witdh="35%">Estado</td>
