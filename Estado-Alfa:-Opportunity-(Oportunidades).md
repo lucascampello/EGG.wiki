@@ -2,7 +2,7 @@
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/a2eb3bdc-f56a-43e5-bb96-f5cc98720c47" witdh="50%" alt="Estado Alfa das Oportunidades"> <br />
-  Figura X: Estado Alfa das Oportunidades
+  Figura 3.2: Estado Alfa das Oportunidades
 </p>
 
 * **Identified (Identificado)**: Foi identificada uma oportunidade comercial, social ou de negócios que poderia ser abordada por uma solução baseada em software.
