@@ -27,7 +27,7 @@
           <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa">Alfas</a></li>
-                  <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#states-estados">Estados</a></li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados">Estados</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#kernel-kernel">Kernel</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es">Cartões</a></li>
                   <ul>
