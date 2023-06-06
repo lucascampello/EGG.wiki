@@ -39,7 +39,7 @@
                      </ul>
                   </ul>
              </ul>
-          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
+          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
       </ul>
     <li> Exemplo de Modelagem </li>
   </ol>
