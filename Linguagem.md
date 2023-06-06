@@ -74,7 +74,7 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa" alt="Sitaxe Gráfica: Alfas">Sitaxe Gráfica: Alfas</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados" alt="Sitaxe Gráfica: Estados">Sitaxe Gráfica: Estados</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel" alt="Sintaxe Gráfica: Kernel">Sintaxe Gráfica: Kernel</a></li>
-   <li><a href="" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
  </ul>
 
