@@ -25,6 +25,7 @@
       <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> Linguagem </a>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#alphas-alfas">Alfas</a></li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#kernel-kernel">Kernel</a></li>
              </ul>
     </li>
     <li> Exemplo de Modelagem </li>
