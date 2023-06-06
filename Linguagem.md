@@ -20,7 +20,7 @@ Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas
 
 **Style Guidelines (Guia de Estilo):**
 <ul>
-  <li>Centralize o nome da Alpha Association acima ou abaixo da linha de associação em face simples.</li>
+  <li>Centralize o nome da <b>Associação Alfa</b> acima ou abaixo da linha de associação em face simples.</li>
   <li> Uma seta aberta <b>‘>’</b> ou <b>‘<’</b> ao lado do nome da associação e apontando ao longo da linha de associação indica a ordem de leitura e compreensão da associação. Esta ponta de seta é apenas para fins de documentação e não tem significado semântico geral.</li>
   <li>Se os limites inferior e superior forem incluídos, use a notação <b>“<limite inferior>..<limite superior>”</b> como por exemplo <b>“0..3”</b>; se o limite inferior e superior forem iguais, exclua o <b>“..”</b> e mostre apenas um dos limites. Deixe um valor limite de -1 implicar um <b>“número arbitrário de instâncias”</b> e denote isso como <b>“*”</b></li>
 </ul>
