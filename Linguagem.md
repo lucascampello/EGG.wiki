@@ -74,10 +74,20 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa" alt="Sitaxe Gráfica: Alfas">Sitaxe Gráfica: Alfas</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados" alt="Sitaxe Gráfica: Estados">Sitaxe Gráfica: Estados</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel" alt="Sintaxe Gráfica: Kernel">Sintaxe Gráfica: Kernel</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
-
  </ul>
-
+## Visão 2 : Sub-alfas e Produtos de Trabalho 
+ <ul>
+   <li><a href="" alt="Sitaxe Gráfica: Produto de Trabalho">Sitaxe Gráfica: Produto de Trabalho</a></li>
+   <li><a href="" alt="Sitaxe Gráfica: Contenção Alfa">Sitaxe Gráfica: Contenção Alfa</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Manifesto do Produto de Trabalho">Sintaxe Gráfica: Manifesto do Produto de Trabalho</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Nível de detalhe">Sintaxe Gráfica: Nível de detalhe</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Sucessor do nível de detalhe">Sintaxe Gráfica: Sucessor do nível de detalhe</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Pratica">Sintaxe Gráfica: Prática</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
+   <li><a href="" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
+ </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
