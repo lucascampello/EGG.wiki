@@ -17,6 +17,7 @@ Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas
  <img src="https://github.com/lucascampello/EGG/assets/19650956/b03ba19d-4299-4161-9577-81098c3e7d6e" width="35%" alt=""> <br/>
  <b> Figura X : Representação visual da Linguagem para as associações entre Alfas </b>
 </p>
+
 **Style Guidelines (Guia de Estilo):**
 <ul>
   <li>Centralize o nome da Alpha Association acima ou abaixo da linha de associação em face simples.</li>
