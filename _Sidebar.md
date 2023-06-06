@@ -45,7 +45,7 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)---Produto-de-Trabalho">Produto de Trabalho</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa">Contenção Alfa</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Manifesto-do-Produto-de-Trabalho">Manifesto do Produto de Trabalho</a></li>
-                  <li><a href="">Nível de Detalhe</a></li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-N%C3%ADvel-de-Detalhe">Nível de Detalhe</a></li>
                   <li><a href="">Sucessor do Nível de Detalhe</a></li>
                   <li><a href="">Praticas</a></li>
                   <li><a href="">Diagramas</a></li>
