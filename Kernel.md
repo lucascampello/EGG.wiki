@@ -111,7 +111,15 @@ Estas listas de verificação predefinidas não servem apenas como um comportame
     <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alpha States (Estados Alfa)" width="80%"> <br />
     <b>Figura X: Estados Alfas</b>
 </p>
-
+<ul>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Stakeholders-(Parte-Interessada)"> Estado Alfa - Partes Interessadas</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Opportunity-(Oportunidades)"> Estado Alfa - Oportunidade</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Requirements-(Requisitos)"> Estado Alfa - Requisitos</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-System-Software-(Sistema-de-Software)"> Estado Alfa - Sistema de Software</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Team-(Equipe)"> Estado Alfa - Equipe</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Work-(Trabalho)"> Estado Alfa - Trabalho</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Way-of-Work-(M%C3%A9todo-de-Trabalho)"> Estado Alfa - Método de Trabalho</a></li>
+</ul>
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
