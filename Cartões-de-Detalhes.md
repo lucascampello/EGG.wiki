@@ -36,10 +36,25 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 **Corpo do cartão:** Lista de verificação do estado alfa. Se fornecida, a breve descrição de um ponto de verificação é usada como padrão.
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/d0e7e4e0-d64c-4d03-a4d7-51a0a78ebdc9" witdh="80%" alt="Estrutura de um cartão de detalhes"> <br />
-  Figura X: Estrutura de um cartão de detalhes
+<img src="https://github.com/lucascampello/EGG/assets/19650956/e2f2ec41-6244-45ab-a861-5815230cede3" witdh="80%" alt="Exemplo de Cartão de Detalhe do Estado Alfa Requisitos"> <br />
+  Figura X: Exemplo de Cartão de Detalhe do Estado Alfa Requisitos
 </p>
 
+<a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
+***
 
-<a href="https://github.com/lucascampello/EGG/wiki/Detail-Card:-(Detalhes-dos-Cart%C3%B5es)#detail-card-detalhes-dos-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
+### Alpha Detail Card (Cartão de Detalhe - Alfa)
+
+O seguinte é uma anatomia básica, embora variações sejam permitidas:
+
+**Cabeçalho do cartão:** símbolo alfa e nome na parte superior.
+
+**Corpo do cartão:** Breve descrição do Alfa, seguida de seus símbolos de Estado e seus nomes em sequência.
+
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/be6c13c4-16ec-4adf-ae6f-4d34ff44a6c5" witdh="80%" alt="Exemplo de Cartão do Alfa Requisitos"> <br />
+  Figura X: Exemplo de Cartão de Detalhe do Alfa Requisitos
+</p>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
 ***
