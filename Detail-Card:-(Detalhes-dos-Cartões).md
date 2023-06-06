@@ -1,4 +1,4 @@
-## Detail Card: (Cartão de Detalhe)
+## Detail Card: (Detalhes dos Cartões)
 Um cartão de detalhes é visualizado como um retângulo de contorno sólido em formato de retrato contendo uma mistura de símbolos e sintaxe textual relacionados ao elemento. O seguinte é uma anatomia básica, embora variações sejam permitidas:
 <ul> 
   <li>Elementos Básicos como Alfa, Produto de Trabalho, Espaço de Atividade, Atividade, Competência e Padrão.</li>
