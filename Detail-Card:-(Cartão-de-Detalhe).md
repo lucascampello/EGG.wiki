@@ -1,4 +1,4 @@
-## Detail Card: (Detalhes dos Cartões)
+## Detail Card: (Cartão de Detalhe)
 Um cartão de detalhes é visualizado como um retângulo de contorno sólido em formato de retrato contendo uma mistura de símbolos e sintaxe textual relacionados ao elemento. O seguinte é uma anatomia básica, embora variações sejam permitidas:
 <ul> 
   <li>Elementos Básicos como Alfa, Produto de Trabalho, Espaço de Atividade, Atividade, Competência e Padrão.</li>
@@ -23,5 +23,20 @@ Um cartão de detalhes é visualizado como um retângulo de contorno sólido em 
       <li>Se forem necessários vários cartões para apresentar os detalhes (como pontos de verificação) do subelemento, inclua um número de cartão no rodapé do cartão, por exemplo “Cartão 1 de 2” para cartão número 1 de 2 no total.</li>
    </ul>
 </ul>
+
+### Alpha State Detail Card (Cartão de Detalhe - Estado Alfa)
+
+O seguinte é uma anatomia básica, embora variações sejam permitidas:
+
+**Cabeçalho do cartão:** símbolo alfabético e nome na parte superior, seguidos por um símbolo de estado e nome.
+
+**Corpo do cartão:** Lista de verificação do estado alfa. Se fornecida, a breve descrição de um ponto de verificação é usada como padrão.
+
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/d0e7e4e0-d64c-4d03-a4d7-51a0a78ebdc9" witdh="80%" alt="Estrutura de um cartão de detalhes"> <br />
+  Figura X: Estrutura de um cartão de detalhes
+</p>
+
+
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
