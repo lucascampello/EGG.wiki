@@ -27,4 +27,4 @@ Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#states-estados"> ➡️ Sintaxe Gráfica - Estados </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados"> ➡️ Sintaxe Gráfica - Estados </a>
