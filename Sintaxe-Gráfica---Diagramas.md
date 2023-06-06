@@ -1,4 +1,3 @@
-
 ### Diagrams (Diagramas)
 Os diagramas são introduzidos listando os nós gráficos e links a serem incluídos nos diagramas. Cada nó e link refere-se à especificação de sintaxe de um elemento individual.
 
