@@ -72,7 +72,6 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
 ## Visão 1 : Alfas e Seus Estados 
  <ul>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa">Sitaxe Gráfica: Alfas</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Associa%C3%A7%C3%B5es-Alfas">Sitaxe Gráfica: Associações Alfas</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados">Sitaxe Gráfica: Estados</a></li>
  </ul>
 
