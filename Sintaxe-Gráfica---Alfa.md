@@ -10,6 +10,21 @@
   <li>Centralize o nome do Alfa em negrito, dentro do símbolo ou abaixo do símbolo.</li>
 </ul>
 
+### Associações Alfas
+Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas associados. A linha pode consistir em um ou mais segmentos conectados. A linha de associação é adornada com o nome da associação e, opcionalmente, com os limites inferior e superior dos alfas associados colocados próximo ao final da linha que conecta cada alfa.
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/b03ba19d-4299-4161-9577-81098c3e7d6e" width="35%" alt=""> <br/>
+ <b> Figura 8: Representação visual da Linguagem para as associações entre Alfas </b>
+</p>
+
+**Style Guidelines (Diretriz de Estilo):**
+<ul>
+  <li>Centralize o nome da <b>Associação Alfa</b> acima ou abaixo da linha de associação em face simples.</li>
+  <li> Uma seta aberta <b>‘>’</b> ou <b>‘<’</b> ao lado do nome da associação e apontando ao longo da linha de associação indica a ordem de leitura e compreensão da associação. Esta ponta de seta é apenas para fins de documentação e não tem significado semântico geral.</li>
+  <li>Se os limites inferior e superior forem incluídos, use a notação <b>“<limite inferior>..<limite superior>”</b> como por exemplo <b>“0..3”</b>; se o limite inferior e superior forem iguais, exclua o <b>“..”</b> e mostre apenas um dos limites. Deixe um valor limite de -1 implicar um <b>“número arbitrário de instâncias”</b> e denote isso como <b>“*”</b></li>
+</ul>
+
+
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Associa%C3%A7%C3%B5es-Alfas"> ➡️ Sintaxe Gráfica - Associação Alfa </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#states-estados"> ➡️ Sintaxe Gráfica - Estados </a>
