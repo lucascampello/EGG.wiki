@@ -17,4 +17,4 @@
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Prática</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas"> ➡️ Sintaxe Gráfica - Diagramas</a>
