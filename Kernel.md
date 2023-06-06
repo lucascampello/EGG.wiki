@@ -120,6 +120,7 @@ Estas listas de verificação predefinidas não servem apenas como um comportame
   <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Work-(Trabalho)"> Estado Alfa - Trabalho</a></li>
   <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Way-of-Work-(M%C3%A9todo-de-Trabalho)"> Estado Alfa - Método de Trabalho</a></li>
 </ul>
+
 <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
