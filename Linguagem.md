@@ -81,7 +81,7 @@ Um cartão apresenta um resumo sucinto das coisas mais importantes que você pre
 Em particular, as cartas são fáceis de manifestar como entidades físicas (imprima-as no papel), o que as torna muito práticas e naturais para os praticantes colocarem na mesa, brincarem e raciocinarem sobre; tudo com o objetivo de orientar os praticantes em sua maneira de trabalhar.
 
 <p align="center">
- <img src="https://github.com/lucascampello/EGG/assets/19650956/bdcdbd52-c29d-45c0-84a2-199c861b02b9" width="20%" alt="Estrutura de um Cartão"> <br/>
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/bdcdbd52-c29d-45c0-84a2-199c861b02b9" width="50%" alt="Estrutura de um Cartão"> <br/>
  <b> Figura X : Estrutura de um Cartão </b>
 </p>
 
@@ -89,6 +89,13 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 <ul>
    <li>Coloque o nome do proprietário em negrito no canto superior direito do cartão e use uma fonte com tamanho menor do que para o nome do elemento no canto superior esquerdo.</li>
 </ul>
+
+### Alpha Definition Card (Definição dos Cartões Alfa)
+Um cartão de definição Alpha é definido da seguinte forma:
+*Lado esquerdo do cartão:* diagrama de gráfico de estado para o Alpha.
+*Lado direito do cartão:* Breve descrição do Alfa, bem como uma lista de sua descrição e elementos contidos (sub-alfas ou produtos de trabalho, se houver).
+
+
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
