@@ -29,7 +29,7 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa">Alfas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados">Estados</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel">Kernel</a></li>
-                  <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es">Cartões</a></li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es">Cartões</a></li>
                   <ul>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)">Alfa</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes">Cartões de Detalhes</a></li>
