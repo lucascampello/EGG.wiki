@@ -10,4 +10,4 @@ Um cartão Alfa é definido da seguinte forma:
   Figura 12.1: Exemplo de Cartão Alfa Sistema de Software
 </p>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
