@@ -2,7 +2,7 @@
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/727d25a0-8743-469a-9a74-f378bc9bcbeb" witdh="50%" alt="Estado Alfa dos Requisitos"> <br />
-  Figura X: Estado Alfa dos Requisitos
+  Figura 3.3: Estado Alfa dos Requisitos
 </p>
 
 * **Conceived (Concebida):** A necessidade de um novo sistema foi acordada.
