@@ -24,7 +24,7 @@ Um cartão de detalhes é visualizado como um retângulo de contorno sólido em 
    </ul>
 </ul>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
 ***
 
 ### Alpha State Detail Card (Cartão de Detalhe - Estado Alfa)
@@ -40,7 +40,7 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
   Figura 12.2.1: Exemplo de Cartão de Detalhe do Estado Alfa Requisitos
 </p>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
 ***
 
 ### Alpha Detail Card (Cartão de Detalhe - Alfa)
@@ -56,5 +56,5 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
   Figura 12.2.2: Exemplo de Cartão de Detalhe do Alfa Requisitos
 </p>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
 ***
