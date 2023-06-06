@@ -1,0 +1,27 @@
+## Detail Card: (Cartão de Detalhe)
+Um cartão de detalhes é visualizado como um retângulo de contorno sólido em formato de retrato contendo uma mistura de símbolos e sintaxe textual relacionados ao elemento. O seguinte é uma anatomia básica, embora variações sejam permitidas:
+<ul> 
+  <li>Elementos Básicos como Alfa, Produto de Trabalho, Espaço de Atividade, Atividade, Competência e Padrão.</li>
+  <li>Elementos de linguagem como estado, nível de detalhe e nível de competência.</li>
+  <li>Grupos de Elementos como Prática e Método.</li>
+</ul>
+
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/d0e7e4e0-d64c-4d03-a4d7-51a0a78ebdc9" witdh="80%" alt="Estrutura de um cartão de detalhes"> <br />
+  Figura X: Estrutura de um cartão de detalhes
+</p>
+
+**Style Guidelines (Diretrizes de estilo)**
+<ul>
+  <li>Coloque o nome do elemento em negrito centralizado no cabeçalho do cartão e use uma fonte com tamanho maior do que o corpo do cartão.</li>
+  <li>Se a carta for para um Elemento Básico que tenha um ícone (consulte o atributo “ícone” na subseção 9.3.2.2), coloque o ícone no canto superior direito do corpo da carta.</li>
+  <li>Quando o elemento pertence a um grupo de elementos, coloque o símbolo ou ícone do grupo de elementos (se existir) à esquerda no rodapé do cartão.</li>
+  <li>Para Elementos de Idioma, como Estado, Nível de Detalhe e Nível de Competência:</li>
+    <ul>
+      <li>  Deixe o cabeçalho do cartão visualizar o elemento proprietário (Alfa, Produto de Trabalho ou Competência, respectivamente) e deixe o corpo do cartão visualizar o elemento como um subelemento.</li>
+      <li>Visualize a ordem do subelemento como por exemplo “4/6” no rodapé do cartão.</li>
+      <li>Se forem necessários vários cartões para apresentar os detalhes (como pontos de verificação) do subelemento, inclua um número de cartão no rodapé do cartão, por exemplo “Cartão 1 de 2” para cartão número 1 de 2 no total.</li>
+   </ul>
+</ul>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
