@@ -49,7 +49,10 @@ As seguintes convenções são adotadas nos diagramas ao longo da especificaçã
   <li>Todos os nomes de metaclasses e nomes de classes começam com uma letra maiúscula.</li>
   <li>Uma associação com uma extremidade marcada por uma seta de navegabilidade significa que a associação é navegável na direção dessa extremidade. Uma extremidade de associação marcada com um ponto pertence ao elemento na extremidade oposta. Uma extremidade de associação não marcada com um ponto pertence à própria associação.</li>
 
+# Visão Geral do Conceito da Linguagem
 
+
+# Elementos da Linguagem
 
 ## Alphas (Alfas)
   Um Alfa é visualizado pelo seguinte símbolo, contendo o nome do Alfa ou com o nome do Alfa colocado abaixo do símbolo:
