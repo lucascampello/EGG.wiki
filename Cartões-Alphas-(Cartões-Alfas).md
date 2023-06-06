@@ -7,7 +7,7 @@ Um cartão Alfa é definido da seguinte forma:
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/a0c6ce2f-5978-4e05-851a-7b7bdfab1cc4" witdh="50%" alt="Exemplo de Cartão Alfa Sistema de Software"> <br />
-  Figura X: Exemplo de Cartão Alfa Sistema de Software
+  Figura 12.1: Exemplo de Cartão Alfa Sistema de Software
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
