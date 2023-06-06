@@ -23,6 +23,8 @@
     </li>
     <li>
       <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> Linguagem </a>
+      <ul>
+          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#alphas-alfas">Alfas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#kernel-kernel">Kernel</a></li>
@@ -37,7 +39,8 @@
                      </ul>
                   </ul>
              </ul>
-    </li>
+          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
+      </ul>
     <li> Exemplo de Modelagem </li>
   </ol>
 </ol>  
