@@ -54,7 +54,7 @@ As seguintes convenções são adotadas nos diagramas ao longo da especificaçã
 
 Esta seção apresenta uma introdução narrativa aos elementos mais importantes da linguagem e ilustra sua semântica em um nível grosseiro.
 
-A Figura 1 ilustra informalmente os principais elementos da linguagem e suas associações mais importantes. Os elementos centralizados na figura (ou seja, Alfa, Estado Alfa, Espaço de Atividade e Competência) são usados para descrever o conteúdo de um Kernel. Eles fornecem as coisas abstratas e essenciais para fazer, coisas para trabalhar e coisas para saber em empreendimentos de engenharia de software. Considera-se suficiente conhecer esses quatro elementos para poder falar sobre o estado, o progresso e a integridade de um empreendimento de engenharia de software.
+A Figura 6 ilustra informalmente os principais elementos da linguagem e suas associações mais importantes. Os elementos centralizados na figura (ou seja, Alfa, Estado Alfa, Espaço de Atividade e Competência) são usados para descrever o conteúdo de um Kernel. Eles fornecem as coisas abstratas e essenciais para fazer, coisas para trabalhar e coisas para saber em empreendimentos de engenharia de software. Considera-se suficiente conhecer esses quatro elementos para poder falar sobre o estado, o progresso e a integridade de um empreendimento de engenharia de software.
 
 Enquanto os elementos usados em um Kernel representam coisas abstratas, orientações concretas podem ser criadas por meio de Práticas adicionando elementos como os mostrados no lado direito da figura. Os Produtos de Trabalho representam as coisas concretas com as quais trabalhar, fornecendo evidências para os estados em que um Alfa está. Por exemplo, o código-fonte fornece evidências sobre se um componente está totalmente implementado ou apenas um esboço. As atividades fornecem orientação explícita sobre como produzir ou atualizar produtos de trabalho, o que eventualmente levará a mudanças de estado em alguns Alpha.
 
@@ -62,7 +62,7 @@ A semântica dinâmica da linguagem está relacionada com os estados e atividade
 
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/13c61239-7dd9-4b92-a4aa-060a083a7b8e" width="50%" alt="Visão Geral da Linguagem"> <br/>
- <b> Figura 1: Visão Geral da Linguagem </b>
+ <b> Figura 6: Visão Geral da Linguagem </b>
 </p>
 
 Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem ser anexados a qualquer elemento de linguagem. <b>Eles não são considerados pela semântica dinâmica da linguagem definida nesta especificação.</b> Exemplos de Recursos incluem modelos anexados a Produtos de Trabalho, scripts ou ferramentas anexadas a Atividades e materiais de aprendizagem ou testes anexados a Competências. Uma maneira simples e usual de adequar ou adaptar práticas predefinidas é adicionar recursos especializados ou substituir os existentes. 
@@ -73,7 +73,7 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
   Um Alfa é visualizado pelo seguinte símbolo, contendo o nome do Alfa ou com o nome do Alfa colocado abaixo do símbolo:
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/72d804c9-4b8c-4272-a38a-9c6c2ab5d036" width="35%" alt=""> <br/>
- <b> Figura X : Representação visual da Linguagem para o elemento Alfa </b>
+ <b> Figura 7: Representação visual da Linguagem para o elemento Alfa </b>
 </p>
 
 **Style Guidelines (Diretriz de Estilo):**
@@ -86,7 +86,7 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
 Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas associados. A linha pode consistir em um ou mais segmentos conectados. A linha de associação é adornada com o nome da associação e, opcionalmente, com os limites inferior e superior dos alfas associados colocados próximo ao final da linha que conecta cada alfa.
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/b03ba19d-4299-4161-9577-81098c3e7d6e" width="35%" alt=""> <br/>
- <b> Figura X : Representação visual da Linguagem para as associações entre Alfas </b>
+ <b> Figura 8: Representação visual da Linguagem para as associações entre Alfas </b>
 </p>
 
 **Style Guidelines (Diretriz de Estilo):**
@@ -104,7 +104,7 @@ Um Kernel é visualizado por um hexágono contendo uma roda dentada contendo o n
 
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/6c029baa-a137-4483-a85a-d13c8cb3551e" width="30%" alt=""> <br/>
- <b> Figura X : Representação visual da Linguagem para o elemento Kernel</b>
+ <b> Figura 9: Representação visual da Linguagem para o elemento Kernel</b>
 </p>
 
 **Style Guidelines (Diretrizes de estilo):**
@@ -120,7 +120,7 @@ Um Estado é visualizado por um retângulo com cantos arredondados contendo o no
 
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/8f0d6510-1a14-4f53-808b-511b8acb463f" width="20%" alt=""> <br/>
- <b> Figura X : Representação visual da Linguagem para um estado </b>
+ <b> Figura 10: Representação visual da Linguagem para um estado </b>
 </p>
 
 **Style Guidelines (Diretrizes de estilo):**
@@ -133,7 +133,7 @@ Uma associação de sucessor de estado é visualizada por uma linha sólida com 
 
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/5de05751-1d9d-4c9d-8299-0f88cd4f0bfa" width="20%" alt=""> <br/>
- <b> Figura X : Representação visual da Linguagem para associações de estados </b>
+ <b> Figura 11: Representação visual da Linguagem para associações de estados </b>
 </p>
 
 **Style Guidelines (Diretrizes de estilo):**
@@ -153,7 +153,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/bdcdbd52-c29d-45c0-84a2-199c861b02b9" width="80%" alt="Estrutura de um Cartão"> <br/>
- <b> Figura X : Estrutura de um Cartão </b>
+ <b> Figura 12: Estrutura de um Cartão </b>
 </p>
 
 **Style Guidelines (Diretrizes de estilo):**
