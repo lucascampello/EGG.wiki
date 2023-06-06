@@ -67,9 +67,10 @@ A semântica dinâmica da linguagem está relacionada com os estados e atividade
 
 Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem ser anexados a qualquer elemento de linguagem. <b>Eles não são considerados pela semântica dinâmica da linguagem definida nesta especificação.</b> Exemplos de Recursos incluem modelos anexados a Produtos de Trabalho, scripts ou ferramentas anexadas a Atividades e materiais de aprendizagem ou testes anexados a Competências. Uma maneira simples e usual de adequar ou adaptar práticas predefinidas é adicionar recursos especializados ou substituir os existentes. 
 
-# Elementos da Linguagem
+# Sintaxe Gráfica
 
-## Alphas (Alfas)
+## Visão 1 : Alfas e Seus Estados 
+### Alphas (Alfas)
   Um Alfa é visualizado pelo seguinte símbolo, contendo o nome do Alfa ou com o nome do Alfa colocado abaixo do símbolo:
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/72d804c9-4b8c-4272-a38a-9c6c2ab5d036" width="35%" alt=""> <br/>
@@ -99,7 +100,7 @@ Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
-## Kernel (Kernel)
+### Kernel (Kernel)
 Um Kernel é visualizado por um hexágono contendo uma roda dentada contendo o nome do Kernel ou com o nome do Kernel colocado abaixo do símbolo.
 
 <p align="center">
@@ -115,7 +116,7 @@ Um Kernel é visualizado por um hexágono contendo uma roda dentada contendo o n
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
-## States (Estados)
+### States (Estados)
 Um Estado é visualizado por um retângulo com cantos arredondados contendo o nome do Estado.
 
 <p align="center">
@@ -145,7 +146,7 @@ Uma associação de sucessor de estado é visualizada por uma linha sólida com 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
-## Cards (Cartões)
+### Cards (Cartões)
 
 Um cartão apresenta um resumo sucinto das coisas mais importantes que você precisa lembrar sobre um elemento. Em muitos casos, tudo o que um praticante precisa para ser capaz de aplicar um kernel ou uma prática é um conjunto de cartas correspondente.
 
@@ -173,7 +174,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
 
-## Diagrams (Diagramas)
+### Diagrams (Diagramas)
 Os diagramas são introduzidos listando os nós gráficos e links a serem incluídos nos diagramas. Cada nó e link refere-se à especificação de sintaxe de um elemento individual.
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
