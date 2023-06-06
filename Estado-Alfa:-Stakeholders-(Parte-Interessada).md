@@ -2,7 +2,7 @@
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/34233a4e-9486-42f7-a5c1-5fc334713dc5" witdh="50%" alt="Estado Alfa dos Stakeholders"> <br />
-  Figura X: Estado Alfa dos Stakeholders
+  Figura 3.1: Estado Alfa dos Stakeholders
 </p>
 
 * **Recognized (Reconhecido)**: As partes interessadas foram identificadas.
