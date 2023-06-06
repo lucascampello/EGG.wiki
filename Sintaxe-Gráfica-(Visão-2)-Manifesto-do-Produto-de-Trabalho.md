@@ -24,4 +24,4 @@ hierarquia da esquerda para a direita.</li>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Manifesto do Produto de Trabalho </a>
+<a href=""> ➡️ Sintaxe Gráfica - Nível de Detalhe</a>
