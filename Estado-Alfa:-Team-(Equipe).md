@@ -82,7 +82,7 @@
     <td witdh="65%">Lista de Verificação</td>
   </tr>
   <tr>
-    <td>Colaborando</td>
+    <td>Atuando</td>
     <td> 
        <ul>
          <li>A equipa cumpre consistentemente os seus compromissos.</li>
@@ -102,7 +102,7 @@
     <td witdh="65%">Lista de Verificação</td>
   </tr>
   <tr>
-    <td>Colaborando</td>
+    <td>Adiado</td>
     <td> 
        <ul>
          <li>As responsabilidades da equipe foram entregues ou cumpridas.</li>
