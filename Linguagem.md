@@ -93,6 +93,10 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 <ul>
   <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)">Cartões Alfas</a></li>
   <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes">Cartões de Detalhes</a></li>
+  <ul>
+      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes#alpha-state-detail-card-cart%C3%A3o-de-detalhe---estado-alfa">Cartão de Detalhe - Estados Alfa</a></li>
+      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes#alpha-detail-card-cart%C3%A3o-de-detalhe---alfa">Cartão de Detalhe - Alfa</a></li>
+  </ul>
 </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
