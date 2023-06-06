@@ -28,4 +28,4 @@ Uma associação de sucessor de nível de detalhe é visualizada por uma linha s
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Nível de Detalhe</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Pr%C3%A1tica"> ➡️ Sintaxe Gráfica - Prática</a>
