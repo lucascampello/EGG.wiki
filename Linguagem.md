@@ -1,11 +1,12 @@
 ## Alphas (Alfas)
-
+  Um Alfa é visualizado pelo seguinte símbolo, contendo o nome do Alfa ou com o nome do Alfa colocado abaixo do símbolo:
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/72d804c9-4b8c-4272-a38a-9c6c2ab5d036" width="35%" alt=""> <br/>
  <b> Figura X : Representação visual da Linguagem para o elemento Alfa </b>
 </p>
 
 ### Associações Alfas
+Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas associados. A linha pode consistir em um ou mais segmentos conectados. A linha de associação é adornada com o nome da associação e, opcionalmente, com os limites inferior e superior dos alfas associados colocados próximo ao final da linha que conecta cada alfa.
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/b03ba19d-4299-4161-9577-81098c3e7d6e" width="35%" alt=""> <br/>
  <b> Figura X : Representação visual da Linguagem para as associações entre Alfas </b>
