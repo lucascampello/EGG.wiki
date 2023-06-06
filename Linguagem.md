@@ -76,5 +76,15 @@ Uma associação de sucessor de estado é visualizada por uma linha sólida com 
 
 ## Cards (Cartões)
 
+Como complemento aos símbolos e diagramas, usamos uma metáfora de cartão (como em cartões de índice de 5x3 polegadas) para visualizar os aspectos mais importantes de um elemento na linguagem Kernel. Um cartão apresenta um resumo sucinto das coisas mais importantes que você precisa lembrar sobre um elemento. Em muitos casos, tudo o que um praticante precisa para ser capaz de aplicar um kernel ou uma prática é um conjunto de cartas correspondente.
+
+Em particular, as cartas são fáceis de manifestar como entidades físicas (imprima-as no papel), o que as torna muito práticas e naturais para os praticantes colocarem na mesa, brincarem e raciocinarem sobre; tudo com o objetivo de orientar os praticantes em sua maneira de trabalhar.
+
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
+***
+
+## Diagrams (Diagramas)
+Os diagramas são introduzidos listando os nós gráficos e links a serem incluídos nos diagramas. Cada nó e link refere-se à especificação de sintaxe de um elemento individual.
+
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
