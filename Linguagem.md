@@ -1,3 +1,13 @@
+A linguagem define não apenas elementos estáticos como Alfas e Produtos de Trabalho, mas também estados associados a eles, ela pode ser usada não apenas para expressar descrições de métodos estáticos, mas também semântica dinâmica. Usando os Estados Alfas individuais e seus Produtos de Trabalho constituintes, o estado geral de um empreendimento de engenharia de software pode ser expresso. Com base nisso, a semântica denotacional pode ser definida para uma função que apoia uma equipe na execução de um empreendimento de engenharia de software, usando o estado atual e uma especificação do estado desejado para criar uma lista de “coisas a fazer” de atividades a serem executadas. executado pela equipe.
+
+Em um empreendimento grande ou complexo, esta função pode ser fornecida por uma ferramenta especializada. Em empreendimentos menores, onde a sobrecarga de suporte de ferramenta não pode ser justificada, a função representa uma receita manual que pode ser seguida para determinar a orientação sobre como proceder.
+
+# Especificação Técnica
+
+Essa especificação é construída usando uma combinação de três técnicas diferentes: um <b>metamodelo</b>, uma <b>linguagem formal</b> e uma <b>linguagem natural</b>. O <b>metamodelo</b> expressa a sintaxe abstrata e algumas restrições nas relações estruturais entre os elementos. Um invariante é fornecido para cada elemento que, juntamente com as restrições estruturais do metamodelo, fornece as regras de boa formação da linguagem (a semântica estática). As invariantes e algumas operações adicionais são declaradas usando a Object Constraint Language (OCL) como a linguagem formal usada neste documento. A <b>composição dos elementos</b>, bem como a <b>semântica dinâmica</b> são descritas usando linguagem natural (inglês) acompanhadas de definições formais usando o Vienna Development Method (Método de Desenvolvimento de Viena), quando apropriado.
+
+Para fins práticos iremos nos deter na apresentação da linguagem com a semântica dinâmica, caso seja necessário maior detalhamento quanto a nossa apresentação neste Wiki sugerimos a leitura completa da descrição da linguagem a partir do item 9 (a partindo da página 83) da <a href="https://www.omg.org/spec/Essence/1.2/PDF">especificação do Essence 1.2</a>.
+
 ## Alphas (Alfas)
   Um Alfa é visualizado pelo seguinte símbolo, contendo o nome do Alfa ou com o nome do Alfa colocado abaixo do símbolo:
 <p align="center">
