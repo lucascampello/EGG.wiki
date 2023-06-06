@@ -30,7 +30,10 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es">Cartões</a></li>
                   <ul>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)">Alfa</a></li>
-                     <li><a href="https://github.com/lucascampello/EGG/wiki/Detail-Card:-(Detalhes-dos-Cart%C3%B5es)#detail-card-detalhes-dos-cart%C3%B5es">Detalhes</a></li>
+                     <li><a href="https://github.com/lucascampello/EGG/wiki/Detail-Card:-(Detalhes-dos-Cart%C3%B5es)#detail-card-detalhes-dos-cart%C3%B5es">Cartões de Detalhes</a></li>
+                     <ul>
+                        <li><a href="https://github.com/lucascampello/EGG/wiki/Detail-Card%3A-%28Detalhes-dos-Cart%C3%B5es%29/_edit#alpha-state-detail-card-cart%C3%A3o-de-detalhe---estado-alfa">Estados Alfa</a></li>
+                     </ul>
                   </ul>
              </ul>
     </li>
