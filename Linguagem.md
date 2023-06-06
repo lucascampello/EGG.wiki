@@ -77,6 +77,7 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
    <li><a href="" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
  </ul>
+
 ## Visão 2 : Sub-alfas e Produtos de Trabalho 
  <ul>
    <li><a href="" alt="Sitaxe Gráfica: Produto de Trabalho">Sitaxe Gráfica: Produto de Trabalho</a></li>
