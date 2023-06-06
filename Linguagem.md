@@ -90,12 +90,9 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
    <li>Coloque o nome do proprietário em negrito no canto superior direito do cartão e use uma fonte com tamanho menor do que para o nome do elemento no canto superior esquerdo.</li>
 </ul>
 
-### Alpha Definition Card (Definição dos Cartões Alfa)
-Um cartão de definição Alpha é definido da seguinte forma:
-
-**Lado esquerdo do cartão:** diagrama de gráfico de estado para o Alpha.
-
-**Lado direito do cartão:** Breve descrição do Alfa, bem como uma lista de sua descrição e elementos contidos (sub-alfas ou produtos de trabalho, se houver).
+<ul>
+  <li><a href=""> Cartões Alfas</a></li>
+</ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
