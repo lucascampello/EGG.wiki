@@ -91,7 +91,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 </ul>
 
 <ul>
-  <li><a href=""> Cartões Alfas</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)"> Cartões Alfas</a></li>
 </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
