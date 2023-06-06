@@ -27,7 +27,7 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#alphas-alfas">Alfas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#kernel-kernel">Kernel</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#states-estados">Estados</a></li>
-                  <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es>Cartões</a></li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es">Cartões</a></li>
              </ul>
     </li>
     <li> Exemplo de Modelagem </li>
