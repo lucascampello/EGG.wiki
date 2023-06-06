@@ -37,7 +37,7 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/e2f2ec41-6244-45ab-a861-5815230cede3" witdh="80%" alt="Exemplo de Cartão de Detalhe do Estado Alfa Requisitos"> <br />
-  Figura 12.3: Exemplo de Cartão de Detalhe do Estado Alfa Requisitos
+  Figura 12.2.1: Exemplo de Cartão de Detalhe do Estado Alfa Requisitos
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
@@ -53,7 +53,7 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/be6c13c4-16ec-4adf-ae6f-4d34ff44a6c5" witdh="80%" alt="Exemplo de Cartão do Alfa Requisitos"> <br />
-  Figura 12.4: Exemplo de Cartão de Detalhe do Alfa Requisitos
+  Figura 12.2.2: Exemplo de Cartão de Detalhe do Alfa Requisitos
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
