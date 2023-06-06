@@ -109,7 +109,7 @@ Estas listas de verificação predefinidas não servem apenas como um comportame
 
 <p align="center">
     <img src="https://github.com/lucascampello/EGG/assets/19650956/7d52f54f-355c-4d25-956c-05bf824d8429" alt="Alpha States (Estados Alfa)" width="80%"> <br />
-    <b>Figura X: Estados Alfas</b>
+    <b>Figura 3: Estados Alfas</b>
 </p>
 <ul>
   <li><a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Stakeholders-(Parte-Interessada)"> Estado Alfa - Partes Interessadas</a></li>
@@ -130,7 +130,7 @@ O conjunto de espaços de atividades complementam os Alphas ao fornecer uma vis�
 
 <p align="center">
     <img src="https://github.com/lucascampello/EGG/assets/19650956/f9db0d0d-1ab6-4d72-bdbb-1bf3b8bee4ce" alt="Activity Spaces (Espaços de Atividade)" width="70%"> <br />
-    <b>Figura X: Espaços de Atividade</b>
+    <b>Figura 4: Espaços de Atividade</b>
 </p>
 Na área de interesse do cliente a equipe deve entender a oportunidade e envolver as partes interessadas:
  
@@ -179,7 +179,7 @@ O conjunto de competências complementam os Alfas e os Espaços de Atividades pa
 
 <p align="center">
     <img src="https://github.com/lucascampello/EGG/assets/19650956/a069d7dc-7aa6-42a8-bdc0-5b93af15110b" alt="Competencies (Competências)" width="60%"> <br />
-    <b>Figura X: Competências</b>
+    <b>Figura 5: Competências</b>
 </p>
 
 Na área de interesse cliente a equipe deve ser capaz de demonstrar uma compreensão clara dos aspectos comerciais e técnicos de seu domínio e ter a capacidade de comunicar com precisão as opiniões de seus stakeholders. Isso requer que as seguintes competências estejam disponíveis para a equipe:
