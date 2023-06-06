@@ -81,7 +81,7 @@ Um cartão apresenta um resumo sucinto das coisas mais importantes que você pre
 Em particular, as cartas são fáceis de manifestar como entidades físicas (imprima-as no papel), o que as torna muito práticas e naturais para os praticantes colocarem na mesa, brincarem e raciocinarem sobre; tudo com o objetivo de orientar os praticantes em sua maneira de trabalhar.
 
 <p align="center">
- <img src="https://github.com/lucascampello/EGG/assets/19650956/bdcdbd52-c29d-45c0-84a2-199c861b02b9" width="70%" alt="Estrutura de um Cartão"> <br/>
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/bdcdbd52-c29d-45c0-84a2-199c861b02b9" width="80%" alt="Estrutura de um Cartão"> <br/>
  <b> Figura X : Estrutura de um Cartão </b>
 </p>
 
@@ -91,8 +91,8 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 </ul>
 
 <ul>
-  <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)"> Cartões Alfas</a></li>
-  <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)"> Cartões Alfas</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)">Cartões Alfas</a></li>
+  <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes">Cartões de Detalhes</a></li>
 </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
