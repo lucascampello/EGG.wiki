@@ -5,7 +5,7 @@
  <b> Figura X : Representação visual da Linguagem para o elemento Alfa </b>
 </p>
 
-**Style Guidelines (Guia de Estilo):**
+**Style Guidelines (Diretriz de Estilo):**
 <ul>
   <li>Centralize o nome do Alfa em negrito, dentro do símbolo ou abaixo do símbolo.</li>
 </ul>
@@ -18,7 +18,7 @@ Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas
  <b> Figura X : Representação visual da Linguagem para as associações entre Alfas </b>
 </p>
 
-**Style Guidelines (Guia de Estilo):**
+**Style Guidelines (Diretriz de Estilo):**
 <ul>
   <li>Centralize o nome da <b>Associação Alfa</b> acima ou abaixo da linha de associação em face simples.</li>
   <li> Uma seta aberta <b>‘>’</b> ou <b>‘<’</b> ao lado do nome da associação e apontando ao longo da linha de associação indica a ordem de leitura e compreensão da associação. Esta ponta de seta é apenas para fins de documentação e não tem significado semântico geral.</li>
@@ -29,11 +29,17 @@ Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas
 ***
 
 ## Kernel (Kernel)
+Um Kernel é visualizado por um hexágono contendo uma roda dentada contendo o nome do Kernel ou com o nome do Kernel colocado abaixo do símbolo.
 
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/6c029baa-a137-4483-a85a-d13c8cb3551e" width="30%" alt=""> <br/>
  <b> Figura X : Representação visual da Linguagem para o elemento Alfa </b>
 </p>
+
+**Style Guidelines (Diretrizes de estilo):**
+<ul>
+   <li>Centralize o nome do Kernel em negrito, dentro do símbolo ou abaixo do símbolo.</li>
+</ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
