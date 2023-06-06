@@ -43,7 +43,7 @@
           <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)---Produto-de-Trabalho">Produto de Trabalho</a></li>
-                  <li><a href="">Contenção Alfa</a></li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa">Contenção Alfa</a></li>
                   <li><a href="">Manifesto do Produto de Trabalho</a></li>
                   <li><a href="">Nível de Detalhe</a></li>
                   <li><a href="">Sucessor do Nível de Detalhe</a></li>
