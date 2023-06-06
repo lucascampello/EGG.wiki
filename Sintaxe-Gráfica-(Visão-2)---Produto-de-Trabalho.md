@@ -1,4 +1,4 @@
-### Work Product (Produto do Trabalho)
+### Work Product (Produto de Trabalho)
   Um Produto de Trabalho é visualizado pelo seguinte símbolo, contendo o nome do Produto de Trabalho ou com o nome do Produto de Trabalho colocado abaixo do símbolo:
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/39e12434-b5bb-43e2-9e3f-7178af123750" width="50%" alt="Representação visual da Linguagem para o Produto do Trabalho"> <br/>
