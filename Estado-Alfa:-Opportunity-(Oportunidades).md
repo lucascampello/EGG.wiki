@@ -119,4 +119,5 @@
   </tr>
 </table>
 
+<a href="https://github.com/lucascampello/EGG/wiki/Kernel#alpha-states-estados-alfas"> :arrow_up_small: Voltar aos Estados Alfas</a>
 
