@@ -48,9 +48,24 @@ As seguintes convenções são adotadas nos diagramas ao longo da especificaçã
 <ul>
   <li>Todos os nomes de metaclasses e nomes de classes começam com uma letra maiúscula.</li>
   <li>Uma associação com uma extremidade marcada por uma seta de navegabilidade significa que a associação é navegável na direção dessa extremidade. Uma extremidade de associação marcada com um ponto pertence ao elemento na extremidade oposta. Uma extremidade de associação não marcada com um ponto pertence à própria associação.</li>
+</ul>
 
 # Visão Geral do Conceito da Linguagem
 
+Esta seção apresenta uma introdução narrativa aos elementos mais importantes da linguagem e ilustra sua semântica em um nível grosseiro.
+
+A Figura 1 ilustra informalmente os principais elementos da linguagem e suas associações mais importantes. Os elementos centralizados na figura (ou seja, Alfa, Estado Alfa, Espaço de Atividade e Competência) são usados para descrever o conteúdo de um Kernel. Eles fornecem as coisas abstratas e essenciais para fazer, coisas para trabalhar e coisas para saber em empreendimentos de engenharia de software. Considera-se suficiente conhecer esses quatro elementos para poder falar sobre o estado, o progresso e a integridade de um empreendimento de engenharia de software.
+
+Enquanto os elementos usados em um Kernel representam coisas abstratas, orientações concretas podem ser criadas por meio de Práticas adicionando elementos como os mostrados no lado direito da figura. Os Produtos de Trabalho representam as coisas concretas com as quais trabalhar, fornecendo evidências para os estados em que um Alfa está. Por exemplo, o código-fonte fornece evidências sobre se um componente está totalmente implementado ou apenas um esboço. As atividades fornecem orientação explícita sobre como produzir ou atualizar produtos de trabalho, o que eventualmente levará a mudanças de estado em alguns Alpha.
+
+A semântica dinâmica da linguagem está relacionada com os estados e atividades alfa. Com base nos Estados em que um empreendimento está e nos Estados que uma equipe deseja alcançar em seguida, são derivadas as Atividades que conduzem o empreendimento em direção a esse objetivo.
+
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/13c61239-7dd9-4b92-a4aa-060a083a7b8e" width="50%" alt="Visão Geral da Linguagem"> <br/>
+ <b> Figura 1: Visão Geral da Linguagem </b>
+</p>
+
+Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem ser anexados a qualquer elemento de linguagem. <b>Eles não são considerados pela semântica dinâmica da linguagem definida nesta especificação.</b> Exemplos de Recursos incluem modelos anexados a Produtos de Trabalho, scripts ou ferramentas anexadas a Atividades e materiais de aprendizagem ou testes anexados a Competências. Uma maneira simples e usual de adequar ou adaptar práticas predefinidas é adicionar recursos especializados ou substituir os existentes. 
 
 # Elementos da Linguagem
 
