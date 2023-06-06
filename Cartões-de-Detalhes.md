@@ -24,6 +24,9 @@ Um cartão de detalhes é visualizado como um retângulo de contorno sólido em 
    </ul>
 </ul>
 
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
+***
+
 ### Alpha State Detail Card (Cartão de Detalhe - Estado Alfa)
 
 O seguinte é uma anatomia básica, embora variações sejam permitidas:
@@ -38,5 +41,5 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 </p>
 
 
-
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#cards-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Detail-Card:-(Detalhes-dos-Cart%C3%B5es)#detail-card-detalhes-dos-cart%C3%B5es"> :arrow_up_small: Voltar aos Cartões de Detalhes</a>
+***
