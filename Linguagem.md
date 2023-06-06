@@ -5,12 +5,23 @@
  <b> Figura X : Representação visual da Linguagem para o elemento Alfa </b>
 </p>
 
+**Style Guidelines (Guia de Estilo):**
+<ul>
+  <li>Centralize o nome do Alfa em negrito, dentro do símbolo ou abaixo do símbolo.</li>
+</ul>
+
+
 ### Associações Alfas
 Uma Associação Alfa é visualizada por uma linha sólida conectando dois Alfas associados. A linha pode consistir em um ou mais segmentos conectados. A linha de associação é adornada com o nome da associação e, opcionalmente, com os limites inferior e superior dos alfas associados colocados próximo ao final da linha que conecta cada alfa.
 <p align="center">
  <img src="https://github.com/lucascampello/EGG/assets/19650956/b03ba19d-4299-4161-9577-81098c3e7d6e" width="35%" alt=""> <br/>
  <b> Figura X : Representação visual da Linguagem para as associações entre Alfas </b>
 </p>
+**Style Guidelines (Guia de Estilo):**
+<ul>
+  <li>Centralize o nome da Alpha Association acima ou abaixo da linha de associação em face simples.</li>
+  <li> Uma seta aberta <b>‘>’</b> ou <b>‘<’</b> ao lado do nome da associação e apontando ao longo da linha de associação indica a ordem de leitura e compreensão da associação. Esta ponta de seta é apenas para fins de documentação e não tem significado semântico geral.</li>
+  <li>Se os limites inferior e superior forem incluídos, use a notação <b>“<limite inferior>..<limite superior>”</b> como por exemplo <b>“0..3”</b>; se o limite inferior e superior forem iguais, exclua o <b>“..”</b> e mostre apenas um dos limites. Deixe um valor limite de -1 implicar um <b>“número arbitrário de instâncias”</b> e denote isso como <b>“*”</b></li>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
