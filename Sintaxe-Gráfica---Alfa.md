@@ -10,6 +10,6 @@
   <li>Centralize o nome do Alfa em negrito, dentro do símbolo ou abaixo do símbolo.</li>
 </ul>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  VOLTAR</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Associa%C3%A7%C3%B5es-Alfas"> ➡️ PROXIMO </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Associa%C3%A7%C3%B5es-Alfas"> ➡️ Sintaxe Gráfica - Associação Alfa </a>
