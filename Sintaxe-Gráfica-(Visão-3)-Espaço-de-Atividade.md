@@ -20,4 +20,4 @@
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-3--atividades-e-espaços-de-atividades"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Competência </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Associa%C3%A7%C3%B5es-de-Atividades"> ➡️ Sintaxe Gráfica - Associação de Atividades </a>
