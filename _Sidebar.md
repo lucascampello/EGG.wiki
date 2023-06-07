@@ -53,25 +53,27 @@
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Defini%C3%A7%C3%A3o-do-Produto-de-Trabalho">Definição do Produto de Trabalho</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-do-Nível-de-Detalhe">Nível de Detalhe</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Produto-de-Trabalho">Detalhes do Produto de Trabalho</a></li>
-                     <li><a href="">Detalhes da Prática</a></li>
-                     <li><a href="">Detalhes do Método</a></li>
+                     <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%A3o-de-Detalhe-da-Pr%C3%A1tica">Detalhes da Prática</a></li>
+                     <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%A3o-de-Detalhes-do-M%C3%A9todo">Detalhes do Método</a></li>
                   </ul>
              </ul>
              <li><a href="">Visão 3: Espaços de atividades e atividades</a></li>
              <ul>
-                  <li><a href="">Produto de Trabalho</a></li>
-                  <li><a href="">Contenção Alfa</a></li>
-                  <li><a href="">Manifesto do Produto de Trabalho</a></li>
-                  <li><a href="">Nível de Detalhe</a></li>
-                  <li><a href="">Praticas</a></li>
-                  <li><a href="">Diagramas</a></li>
-                  <li><a href="">Cartões</a></li>
+                  <li>Atividades</li>
+                  <li>Espaço de Atividades</li>
+                  <li>Associações de Atividades</li>
+                  <li>Competências</li>
+                  <li>Níveis de Competências</li>
+                  <li>Diagramas</li>
+                  <li>Cartões</li>
                   <ul>
-                     <li><a href="">Definição do Produto de Trabalho</a></li>
-                     <li><a href="">Nível de Detalhe</a></li>
-                     <li><a href="">Detalhes do Produto de Trabalho</a></li>
-                     <li><a href="">Detalhes da Prática</a></li>
-                     <li><a href="">Detalhes do Método</a></li>
+                     <li>Atividades</li>
+                     <li>Espaços de Atividade</li>
+                     <li>Definição da Competências</li>
+                     <li>Níveis de Competência</li>
+                     <li>Detalhe da Competência</li>
+                     <li>Detalhe da Atividade</li>
+                     <li>Detalhe do Espaço de Atividade</li>
                   </ul>
              </ul>
              <li><a href="">Visão 4: Padrões</a></li>
