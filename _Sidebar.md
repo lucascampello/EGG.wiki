@@ -50,8 +50,11 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas">Diagramas</a></li>
                   <li><a href="">Cartões</a></li>
                   <ul>
-                     <li><a href="">Alfa</a></li>
-                     <li><a href="">Cartões de Detalhes</a></li>
+                     <li><a href="">Definição do Produto de Trabalho</a></li>
+                     <li><a href="">Nível de Detalhe</a></li>
+                     <li><a href="">Detalhes do Produto de Trabalho</a></li>
+                     <li><a href="">Detalhes da Prática</a></li>
+                     <li><a href="">Detalhes do Método</a></li>
                   </ul>
              </ul>
       </ul>
