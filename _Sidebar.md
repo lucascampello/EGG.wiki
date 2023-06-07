@@ -40,7 +40,7 @@
                      </ul>
                   </ul>
              </ul>
-          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
+          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)---Produto-de-Trabalho">Produto de Trabalho</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa">Contenção Alfa</a></li>
