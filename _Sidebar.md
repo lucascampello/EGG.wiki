@@ -57,7 +57,7 @@
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%A3o-de-Detalhes-do-M%C3%A9todo">Detalhes do Método</a></li>
                   </ul>
              </ul>
-             <li><a href="">Visão 3: Espaços de atividades e atividades</a></li>
+             <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3--atividades-e-espa%C3%A7os-de-atividades">Visão 3: Espaços de atividades e atividades</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Atividade">Atividades</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Espaço-de-Atividade">Espaço de Atividades</a></li>
