@@ -9,7 +9,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-do-Nível-de-Detalhe">Nível de Detalhe</a></li>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Produto-de-Trabalho">Detalhes do Produto de Trabalho</a></li>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhe-da-Prática">Detalhes da Prática</a></li>
- <li>Detalhes do Método</li>
+ <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhe-da-Prática">Detalhes do Método</a></li>
 </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small: Voltar - Sintaxe Gráfica </a>
