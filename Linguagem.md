@@ -101,10 +101,14 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
    <li>Cartões</li>
  </ul>
 
-## Visão 4 :
+## Visão 4: Padrões
  <ul>
-   <li></li>
- </ul>
+    <li>Padrão</li>
+    <li>Associações de Padrões</li>
+    <li>Diagramas</li>
+    <li>Cartões</li>
+  </ul>
+
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
 ***
