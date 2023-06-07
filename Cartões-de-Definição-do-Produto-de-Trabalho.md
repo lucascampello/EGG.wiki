@@ -1,15 +1,17 @@
 ## Cartões: Work Product Definition (Cartões de Definição do Produto de Trabalho) ##
 
-Um cartão de definição de Produto de Trabalho é definido da seguinte forma:
+O seguinte é uma anatomia básica, embora variações sejam permitidas:
 <ul>
-  <li><b>Lado esquerdo do cartão:</b> Diagrama de Nível de Detalhe para o Produto de Trabalho.</li>
-  <li><b>Lado direito do cartão:</b> Breve Descrição do Produto de Trabalho, bem como uma listagem de elementos relacionados (Alfas ou Produtos de Trabalho, se houver).</li>
+  <li><b>Cabeçalho do cartão:</b> Símbolo e nome do Produto de Trabalho na parte superior, seguidos por um símbolo de Nível de Detalhe. Observe que o símbolo de Nível de Detalhe deve ter uma linha de borda tracejada se o Nível de Detalhe for um sucessor (ou sucessor transitivo) de um nível suficiente.</li>
+  <li><b>Corpo do cartão:</b> Lista de verificação do nível de detalhe do produto de trabalho. Se fornecida, a breve descrição de um ponto de verificação é usada como padrão.</li>
 </ul>
 
+
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/3904c278-0ad6-4953-a7ba-246e3acbe1b1" width="" alt="Exemplo de Cartão de Definição de Produto de Trabalho - Modelo Arquitetônico"><br>
-  Figura X: Exemplo de Cartão de Definição de Produto de Trabalho - Modelo Arquitetônico
+<img src="https://github.com/lucascampello/EGG/assets/19650956/3904c278-0ad6-4953-a7ba-246e3acbe1b1" width="60%" alt="Exemplo de Cartão de Definição de Produto de Trabalho de Modelo Arquitetônico"><br>
+  Figura X: Exemplo de Cartão de Definição de Produto de Trabalho de Modelo Arquitetônico
 </p>
+
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
