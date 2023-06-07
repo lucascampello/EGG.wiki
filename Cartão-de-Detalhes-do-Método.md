@@ -11,5 +11,3 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
   Figura X: Cartão de Detalhes do Método Starter
 </p>
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
-
-<a href=""> :arrow_up_small: Próximo Cartão</a>
