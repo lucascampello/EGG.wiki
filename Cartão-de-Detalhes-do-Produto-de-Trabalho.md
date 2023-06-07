@@ -7,8 +7,8 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 </ul>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/b71086d0-3f60-43e8-882e-c6b48df268f8" width="60%" alt="Exemplo de Cartão de Detalhes do Produto de Trabalho de Modelo Arquitetônico"><br>
-  Figura X: Exemplo de Cartão de Detalhes do Produto de Trabalho de Modelo Arquitetônico
+<img src="https://github.com/lucascampello/EGG/assets/19650956/b71086d0-3f60-43e8-882e-c6b48df268f8" width="60%" alt="Exemplo de Cartão de Detalhes do Produto de Trabalho do Modelo Arquitetônico"><br>
+  Figura X: Exemplo de Cartão de Detalhes do Produto de Trabalho do Modelo Arquitetônico
 </p>
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
