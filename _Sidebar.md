@@ -78,11 +78,8 @@
              </ul>
              <li><a href="">Visão 4: Padrões</a></li>
              <ul>
-                  <li><a href="">Produto de Trabalho</a></li>
-                  <li><a href="">Contenção Alfa</a></li>
-                  <li><a href="">Manifesto do Produto de Trabalho</a></li>
-                  <li><a href="">Nível de Detalhe</a></li>
-                  <li><a href="">Praticas</a></li>
+                  <li><a href="">Padrão</a></li>
+                  <li><a href="">Associações de Padrões</a></li>
                   <li><a href="">Diagramas</a></li>
                   <li><a href="">Cartões</a></li>
                   <ul>
