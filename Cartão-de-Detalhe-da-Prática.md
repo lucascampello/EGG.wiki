@@ -7,7 +7,7 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 </ul>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/3ab5e02e-aec2-4df3-974d-bfaca578751b" width="60%" alt="Figura X: Cartão de Detalhes da Prática Diária de Stand-Up"><br>
+<img src="https://github.com/lucascampello/EGG/assets/19650956/f1e46762-2797-45fa-b420-030c53d79e61" width="60%" alt="Figura X: Cartão de Detalhes da Prática Diária de Stand-Up"><br>
   Figura X: Cartão de Detalhes da Prática Diária de Stand-Up
 </p>
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
