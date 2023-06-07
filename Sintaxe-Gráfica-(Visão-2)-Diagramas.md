@@ -35,5 +35,5 @@ Figura X: Exemplo dos Níveis de Detalhe e Suas Associações
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small: Voltar - Sintaxe Gráfica</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> ➡️ Sintaxe Gráfica - Cartões</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> ➡️ Sintaxe Gráfica - Cartões</a>
 ***
