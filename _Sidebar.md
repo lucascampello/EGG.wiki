@@ -78,16 +78,13 @@
              </ul>
              <li><a href="">Visão 4: Padrões</a></li>
              <ul>
-                  <li><a href="">Padrão</a></li>
-                  <li><a href="">Associações de Padrões</a></li>
-                  <li><a href="">Diagramas</a></li>
-                  <li><a href="">Cartões</a></li>
+                  <li>Padrão</li>
+                  <li>Associações de Padrões</li>
+                  <li>Diagramas</li>
+                  <li>Cartões</li>
                   <ul>
-                     <li><a href="">Definição do Produto de Trabalho</a></li>
-                     <li><a href="">Nível de Detalhe</a></li>
-                     <li><a href="">Detalhes do Produto de Trabalho</a></li>
-                     <li><a href="">Detalhes da Prática</a></li>
-                     <li><a href="">Detalhes do Método</a></li>
+                     <li>Definição do Padrão</li>
+                     <li>Detalhes do Padrão</li>
                   </ul>
              </ul>
       </ul>
