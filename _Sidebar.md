@@ -52,7 +52,7 @@
                   <ul>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Defini%C3%A7%C3%A3o-do-Produto-de-Trabalho#cart%C3%B5es-work-product-definition-cart%C3%B5es-de-defini%C3%A7%C3%A3o-do-produto-de-trabalho">Definição do Produto de Trabalho</a></li>
                      <li><a href="">Nível de Detalhe</a></li>
-                     <li><a href="">Detalhes do Produto de Trabalho</a></li>
+                     <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Produto-de-Trabalho">Detalhes do Produto de Trabalho</a></li>
                      <li><a href="">Detalhes da Prática</a></li>
                      <li><a href="">Detalhes do Método</a></li>
                   </ul>
