@@ -1,6 +1,8 @@
 ### Activity Association (Associações de Atividades)
 
-<b>Tipo "parte de"</b>
+<hr> 
+<b>Tipo "parte de" (Composição)</b>
+
   Uma Associação de Atividade que é do tipo “parte de” é visualizada por uma linha sólida conectando um Espaço de Atividade e uma Atividade. A linha pode consistir em um ou mais segmentos conectados. A linha é adornada com um losango preenchido colocado no final da linha que liga o segundo membro da associação.
 
 <p align="center">
@@ -24,6 +26,30 @@ Como alternativa, uma Associação de Atividade pode ser visualizada englobando 
  <b> Figura X: Exemplo de uma associação "parte de" entre atividades</b>
 </p>
 
+<hr> 
+
+<b>Diferente de "parte de"</b>
+
+Uma Associação de Atividade que não é do tipo “parte de” é visualizada por uma linha sólida conectando dois símbolos de Atividade e/ou Espaço de Atividade. A linha pode consistir em um ou mais segmentos conectados. A linha é adornada com uma ponta de seta triangular preenchida colocada no final da linha que conecta end2.
+
+A linha de associação é opcionalmente adornada com o tipo de associação.
+
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/5ee407fd-bae9-4045-81be-ea1dcbfc447b" width="20%" alt="Representação visual da Linguagem para associação não \"parte de\" entre atividades"> <br/>
+ <b> Figura X: Representação visual da Linguagem para associação não "parte de" entre atividades</b>
+</p>
+
+**Style Guidelines (Diretriz de Estilo):**
+<ul>
+  <li>As linhas podem ser desenhadas usando segmentos curvos.</li>
+  <li>Centralize o tipo de Associação de Atividade acima ou abaixo da linha de associação em face simples.</li>
+  <li>Se o tipo de associação de atividade for “início antes do início”, presume-se que seja o mais comum e, portanto, possa ser excluído; outros tipos devem ser mostrados explicitamente.</li>
+</ul>
+
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/418bb888-2973-4ed7-9180-a5b9756cf6a8" width="20%" alt="Exemplo da associação entre atividades"> <br/>
+ <b> Figura X: Exemplo da associação entre atividades</b>
+</p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-3--atividades-e-espaços-de-atividades"> :arrow_up_small:  Sintaxe Gráfica</a>
 
