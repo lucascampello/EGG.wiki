@@ -12,4 +12,4 @@ Um cartão de definição de Produto de Trabalho é definido da seguinte forma:
 </p>
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
-<a href=""> :arrow_up_small: Próximo Cartão</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Produto-de-Trabalho"> :arrow_up_small: Cartão de Detalhes do Produto de Trabalho</a>
