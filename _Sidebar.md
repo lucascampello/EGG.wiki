@@ -57,6 +57,23 @@
                      <li><a href="">Detalhes do Método</a></li>
                   </ul>
              </ul>
+             <li><a href="">Visão 3: Espaços de atividades e atividades</a></li>
+             <ul>
+                  <li><a href="">Produto de Trabalho</a></li>
+                  <li><a href="">Contenção Alfa</a></li>
+                  <li><a href="">Manifesto do Produto de Trabalho</a></li>
+                  <li><a href="">Nível de Detalhe</a></li>
+                  <li><a href="">Praticas</a></li>
+                  <li><a href="">Diagramas</a></li>
+                  <li><a href="">Cartões</a></li>
+                  <ul>
+                     <li><a href="">Definição do Produto de Trabalho</a></li>
+                     <li><a href="">Nível de Detalhe</a></li>
+                     <li><a href="">Detalhes do Produto de Trabalho</a></li>
+                     <li><a href="">Detalhes da Prática</a></li>
+                     <li><a href="">Detalhes do Método</a></li>
+                  </ul>
+             </ul>
       </ul>
     <li> Exemplo de Modelagem </li>
   </ol>
