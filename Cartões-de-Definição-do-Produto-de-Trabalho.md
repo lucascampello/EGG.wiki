@@ -15,4 +15,4 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
-<a href=""> :arrow_up_small: Próximo Cartão</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-do-N%C3%ADvel-de-Detalhe#cart%C3%B5es-level-of-detail-cart%C3%B5es-do-n%C3%ADvel-de-detalhe"> :arrow_up_small: Cartões do Nível de Detalhe</a>
