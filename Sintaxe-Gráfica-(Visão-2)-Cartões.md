@@ -8,7 +8,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Defini%C3%A7%C3%A3o-do-Produto-de-Trabalho">Definição do Produto de Trabalho</a></li>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-do-Nível-de-Detalhe">Nível de Detalhe</a></li>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Produto-de-Trabalho">Detalhes do Produto de Trabalho</a></li>
- <li>Detalhes da Prática</li>
+ <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhe-da-Prática">Detalhes da Prática</a></li>
  <li>Detalhes do Método</li>
 </ul>
 
