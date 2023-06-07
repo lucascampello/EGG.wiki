@@ -1,0 +1,16 @@
+### Cards (Cartões)
+
+Um cartão apresenta um resumo sucinto das coisas mais importantes que você precisa lembrar sobre um elemento. Em muitos casos, tudo o que um praticante precisa para ser capaz de aplicar um kernel ou uma prática é um conjunto de cartas correspondente.
+
+Em particular, as cartas são fáceis de manifestar como entidades físicas (imprima-as no papel), o que as torna muito práticas e naturais para os praticantes colocarem na mesa, brincarem e raciocinarem sobre; tudo com o objetivo de orientar os praticantes em sua maneira de trabalhar.
+
+<ul>
+ <li>Definição do Produto de Trabalho</li>
+ <li>Nível de Detalhe</li>
+ <li>Detalhes do Produto de Trabalho</li>
+ <li>Detalhes da Prática</li>
+ <li>Detalhes do Método</li>
+</ul>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small: Voltar - Sintaxe Gráfica </a>
+***
