@@ -12,4 +12,4 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 </p>
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
-<a href=""> :arrow_up_small: Próximo Cartão</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Método"> :arrow_up_small: Cartão de Detalhe do Método</a>
