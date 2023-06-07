@@ -76,7 +76,7 @@
                      <li>Detalhe do Espaço de Atividade</li>
                   </ul>
              </ul>
-             <li>Visão 4: Padrões</li>
+             <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es">Visão 4: Padrões</a></li>
              <ul>
                   <li>Padrão</li>
                   <li>Associações de Padrões</li>
