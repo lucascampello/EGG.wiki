@@ -17,6 +17,6 @@
 </p>
 
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small:  Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Atividade"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa"> ➡️ Sintaxe Gráfica - Contenção Alfa </a>
+<a href=""> ➡️ Sintaxe Gráfica - Espaço de Atividades </a>
