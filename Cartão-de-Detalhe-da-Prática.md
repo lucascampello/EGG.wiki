@@ -1,5 +1,6 @@
 ## Cartões: Practice Detail (Cartão de Detalhe da Prática) ##
 
+O seguinte é uma anatomia básica, embora variações sejam permitidas:
 <ul>
   <li><b>Cabeçalho do cartão:</b> Nome da prática na parte superior.</li>
   <li><b>Corpo do cartão:</b> Breve descrição da Prática, seguida dos símbolos dos seus elementos proprietários (ou ícones correspondentes se existirem) e seus nomes.</li>
