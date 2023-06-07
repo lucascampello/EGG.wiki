@@ -33,7 +33,7 @@ Figura X: Diagrama de Associação dos Níveis de Detalhe
 Figura X: Exemplo dos Níveis de Detalhe e Suas Associações
 </p>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small: Voltar - Sintaxe Gráfica</a>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> ➡️ Sintaxe Gráfica - Cartões</a>
 ***
