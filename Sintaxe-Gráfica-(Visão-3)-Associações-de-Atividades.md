@@ -53,4 +53,4 @@ A linha de associação é opcionalmente adornada com o tipo de associação.
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-3--atividades-e-espaços-de-atividades"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Competência </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Competência"> ➡️ Sintaxe Gráfica - Competência </a>
