@@ -22,4 +22,4 @@ Como uma alternativa abreviada, um Nível de Competência pode ser visualizado u
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-3--atividades-e-espaços-de-atividades"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Competência </a>
+<a href=""> ➡️ Sintaxe Gráfica - Diagramas (A Fazer)</a>
