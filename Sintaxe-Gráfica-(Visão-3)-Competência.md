@@ -19,4 +19,4 @@ Uma Competência é visualizada por um símbolo de estrela de 5 pontas com o nom
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-3--atividades-e-espaços-de-atividades"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Competência </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Nível-de-Competência"> ➡️ Sintaxe Gráfica - Nivel de Competência </a>
