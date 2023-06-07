@@ -19,4 +19,4 @@
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3-"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href=""> ➡️ Sintaxe Gráfica - Espaço de Atividades </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Espaço-de-Atividade"> ➡️ Sintaxe Gráfica - Espaço de Atividades </a>
