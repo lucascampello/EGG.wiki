@@ -40,7 +40,7 @@
                      </ul>
                   </ul>
              </ul>
-          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
+             <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)---Produto-de-Trabalho">Produto de Trabalho</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa">Contenção Alfa</a></li>
@@ -58,6 +58,23 @@
                   </ul>
              </ul>
              <li><a href="">Visão 3: Espaços de atividades e atividades</a></li>
+             <ul>
+                  <li><a href="">Produto de Trabalho</a></li>
+                  <li><a href="">Contenção Alfa</a></li>
+                  <li><a href="">Manifesto do Produto de Trabalho</a></li>
+                  <li><a href="">Nível de Detalhe</a></li>
+                  <li><a href="">Praticas</a></li>
+                  <li><a href="">Diagramas</a></li>
+                  <li><a href="">Cartões</a></li>
+                  <ul>
+                     <li><a href="">Definição do Produto de Trabalho</a></li>
+                     <li><a href="">Nível de Detalhe</a></li>
+                     <li><a href="">Detalhes do Produto de Trabalho</a></li>
+                     <li><a href="">Detalhes da Prática</a></li>
+                     <li><a href="">Detalhes do Método</a></li>
+                  </ul>
+             </ul>
+             <li><a href="">Visão 4: Padrões</a></li>
              <ul>
                   <li><a href="">Produto de Trabalho</a></li>
                   <li><a href="">Contenção Alfa</a></li>
