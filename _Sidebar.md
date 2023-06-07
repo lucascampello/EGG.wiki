@@ -59,7 +59,7 @@
              </ul>
              <li><a href="">Visão 3: Espaços de atividades e atividades</a></li>
              <ul>
-                  <li>Atividades</li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Atividade">Atividades</a></li>
                   <li>Espaço de Atividades</li>
                   <li>Associações de Atividades</li>
                   <li>Competências</li>
