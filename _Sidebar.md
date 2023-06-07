@@ -76,7 +76,7 @@
                      <li>Detalhe do Espaço de Atividade</li>
                   </ul>
              </ul>
-             <li><a href="">Visão 4: Padrões</a></li>
+             <li>Visão 4: Padrões</li>
              <ul>
                   <li>Padrão</li>
                   <li>Associações de Padrões</li>
