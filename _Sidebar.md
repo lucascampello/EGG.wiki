@@ -50,7 +50,7 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas">Diagramas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões">Cartões</a></li>
                   <ul>
-                     <li><a href="">Definição do Produto de Trabalho</a></li>
+                     <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Defini%C3%A7%C3%A3o-do-Produto-de-Trabalho#cart%C3%B5es-work-product-definition-cart%C3%B5es-de-defini%C3%A7%C3%A3o-do-produto-de-trabalho">Definição do Produto de Trabalho</a></li>
                      <li><a href="">Nível de Detalhe</a></li>
                      <li><a href="">Detalhes do Produto de Trabalho</a></li>
                      <li><a href="">Detalhes da Prática</a></li>
