@@ -87,7 +87,17 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-N%C3%ADvel-de-Detalhe#level-of-detail-successor-associa%C3%A7%C3%A3o-de-n%C3%ADveis-de-detalhe" alt="Sintaxe Gráfica: Sucessor do nível de detalhe">Sintaxe Gráfica: Associação de Níveis de Detalhe</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Pr%C3%A1tica" alt="Sintaxe Gráfica: Pratica">Sintaxe Gráfica: Prática</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
-   <li><a href="" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
+ </ul>
+
+## Visão 3 :
+ <ul>
+   <li></li>
+ </ul>
+
+## Visão 4 :
+ <ul>
+   <li></li>
  </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
