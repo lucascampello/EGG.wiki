@@ -31,14 +31,14 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel">Kernel</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas">Diagramas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es">Cartões</a></li>
-                  <ul>
+<!--                  <ul>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-Alphas-(Cart%C3%B5es-Alfas)">Alfa</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes">Cartões de Detalhes</a></li>
                      <ul>
                         <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes#alpha-state-detail-card-cart%C3%A3o-de-detalhe---estado-alfa">Estados Alfa</a></li>
                         <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Detalhes#alpha-detail-card-cart%C3%A3o-de-detalhe---alfa">Alfa</a></li>
                      </ul>
-                  </ul>
+                  </ul> -->
              </ul>
              <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho">Visão 2: Sub-Alfas e Produtos de Trabalho</a></li>
              <ul>
@@ -49,13 +49,13 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Pr%C3%A1tica">Praticas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas">Diagramas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões">Cartões</a></li>
-                  <ul>
+<!--                                    <ul>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%B5es-de-Defini%C3%A7%C3%A3o-do-Produto-de-Trabalho">Definição do Produto de Trabalho</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-do-Nível-de-Detalhe">Nível de Detalhe</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhes-do-Produto-de-Trabalho">Detalhes do Produto de Trabalho</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%A3o-de-Detalhe-da-Pr%C3%A1tica">Detalhes da Prática</a></li>
                      <li><a href="https://github.com/lucascampello/EGG/wiki/Cart%C3%A3o-de-Detalhes-do-M%C3%A9todo">Detalhes do Método</a></li>
-                  </ul>
+                  </ul> -->
              </ul>
              <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3--atividades-e-espa%C3%A7os-de-atividades">Visão 3: Espaços de atividades e atividades</a></li>
              <ul>
