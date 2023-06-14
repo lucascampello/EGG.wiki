@@ -25,7 +25,7 @@ Uma associação de sucessor de estado é visualizada por uma linha sólida com 
    <li> Use sucessores de estado para visualizar uma sequência lógica por meio de estados, do início ao fim. Visualize sucessores alternativos apenas quando houver conjuntos de estados mutuamente exclusivos envolvidos na sequência do início ao fim. Dentro de uma sequência específica do início ao fim, podemos assumir que qualquer loop ou alternância é permitido sem visualizar os sucessores correspondentes.</li>
 </ul>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Visão 1 : Alfas e Seus Estados</a>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel"> ➡️ Kernel</a>
 ***
