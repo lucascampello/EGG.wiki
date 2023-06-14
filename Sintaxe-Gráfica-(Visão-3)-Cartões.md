@@ -6,7 +6,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 
 <ul>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-de-Definição-de-Atividade">Definição de Atividade</a></li>
- <li><a href="">Espaço de Atividade</a></li>
+ <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-de-Definição-dos-Espaços-de-Atividades">Definição dos Espaços de Atividades</a></li>
  <li><a href="">Definição de Competência</a></li>
  <li><a href="">Detalhes do Nível de Competência</a></li>
  <li><a href="">Detalhe da Competência</a></li>
