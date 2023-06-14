@@ -16,4 +16,4 @@ Um cartão de definição de atividade é definido da seguinte forma:
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
-<a href=""> :arrow_up_small: Cartões do Espaço de Atividade</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Cartões-de-Definição-dos-Espaços-de-Atividades"> :arrow_up_small: Cartões de Definição dos Espaços de Atividades</a>
