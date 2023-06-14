@@ -17,6 +17,8 @@ Figura X: Diagramas das Associações
 Figura X: Exemplo do uso dos nós e suas associações
 </p>
 
+<hr>
+
 <b>Diagramas de Níveis de Detalhe</b>
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/b05e90e6-00fd-482f-8e77-f6b3a79d5839" alt="Diagrama de Níveis de Detalhe"><br>
