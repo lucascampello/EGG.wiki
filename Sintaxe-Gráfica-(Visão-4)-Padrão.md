@@ -2,7 +2,7 @@
  Um Padrão é visualizado pelo seguinte símbolo, com o nome do Padrão colocado abaixo do símbolo:
 
 <p align="center">
- <img src="https://github.com/lucascampello/EGG/assets/19650956/19fd2d89-8d6d-4889-ad33-c85590b09540" width="30%" alt="Representação Visual de um Padrão"> <br/>
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/19fd2d89-8d6d-4889-ad33-c85590b09540" width="20%" alt="Representação Visual de um Padrão"> <br/>
  <b> Figura X: Representação Visual de um Padrão</b>
 </p>
 
