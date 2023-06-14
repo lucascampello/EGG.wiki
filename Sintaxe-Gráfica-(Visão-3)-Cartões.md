@@ -10,7 +10,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
  <li><a href="https://github.com/lucascampello/EGG/wiki/Definição-de-Competência">Definição de Competência</a></li>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-de-Detalhe-do-Nível-de-Competência">Detalhes de Nível de Competência</a></li>
  <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão%20de%20Detalhe%20de%20Competência">Detalhe da Competência</a></li>
- <li><a href="">Detalhe da Atividade</a></li>
+ <li><a href="https://github.com/lucascampello/EGG/wiki/Cartão-de-Detalhe-da-Atividade">Detalhe da Atividade</a></li>
  <li><a href="">Detalhe do Espaço de Atividade</a></li>
 </ul>
 
