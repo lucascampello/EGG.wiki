@@ -20,5 +20,3 @@ Um cartão de definição de padrão é definido da seguinte forma:
 </p>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-4)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
-
-<a href=""> :arrow_up_small: Cartões de Detalhe de Padrão</a>
