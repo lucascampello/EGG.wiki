@@ -11,7 +11,7 @@ Figura X: Diagramas dos Padrões
 Figura X: Diagramas das Associações
 </p>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3--atividades-e-espa%C3%A7os-de-atividades"> :arrow_up_small: Voltar - Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3--atividades-e-espa%C3%A7os-de-atividades"> :arrow_up_small: Visão 4: Padrões</a>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> ➡️ Sintaxe Gráfica - Cartões</a>
 ***
