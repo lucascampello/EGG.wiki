@@ -15,4 +15,4 @@ Um cartão de definição de Espaço de Atividade é definido da seguinte forma:
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
-<a href=""> :arrow_up_small: Cartões do Espaço de Atividade</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Definição-de-Competência"> :arrow_up_small: Cartões de Definição de Competência</a>
