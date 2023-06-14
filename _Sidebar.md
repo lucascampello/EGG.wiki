@@ -70,7 +70,7 @@
              <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es">Visão 4: Padrões</a></li>
              <ul>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-4)-Padrão">Padrão</a></li>
-                  <li>Associações de Padrões</li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-4)-Associação-de-Padrões">Associações de Padrões</a></li>
                   <li>Diagramas</li>
                   <li>Cartões</li>
              </ul>
