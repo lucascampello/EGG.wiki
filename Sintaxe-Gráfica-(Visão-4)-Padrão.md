@@ -20,4 +20,4 @@
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es"> :arrow_up_small:  Sintaxe Gráfica</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Espaço-de-Atividade"> ➡️ Sintaxe Gráfica - Espaço de Atividades </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Espaço-de-Atividade"> ➡️ Associação de Padrão </a>
