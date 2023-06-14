@@ -73,10 +73,6 @@
                   <li>Associações de Padrões</li>
                   <li>Diagramas</li>
                   <li>Cartões</li>
-                  <ul>
-                     <li>Definição do Padrão</li>
-                     <li>Detalhes do Padrão</li>
-                  </ul>
              </ul>
       </ul>
     <li> Exemplo de Modelagem </li>
