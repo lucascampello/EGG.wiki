@@ -71,30 +71,30 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
 
 ## Visão 1 : Alfas e Seus Estados 
  <ul>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa" alt="Sitaxe Gráfica: Alfas">Sitaxe Gráfica: Alfas</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados" alt="Sitaxe Gráfica: Estados">Sitaxe Gráfica: Estados</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel" alt="Sintaxe Gráfica: Kernel">Sintaxe Gráfica: Kernel</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa" alt="Alfas">Alfas</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados" alt="Estados">Estados</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel" alt="Kernel">Kernel</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas" alt="Diagramas">Diagramas</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es" alt="Cartões">Cartões</a></li>
  </ul>
 
 ## Visão 2 : Sub-alfas e Produtos de Trabalho 
  <ul>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)---Produto-de-Trabalho" alt="Sitaxe Gráfica: Produto de Trabalho">Sitaxe Gráfica: Produto de Trabalho</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa" alt="Sitaxe Gráfica: Contenção Alfa">Sitaxe Gráfica: Contenção Alfa</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Manifesto-do-Produto-de-Trabalho" alt="Sintaxe Gráfica: Manifesto do Produto de Trabalho">Sintaxe Gráfica: Manifesto do Produto de Trabalho</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-N%C3%ADvel-de-Detalhe" alt="Sintaxe Gráfica: Nível de detalhe">Sintaxe Gráfica: Nível de detalhe</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-N%C3%ADvel-de-Detalhe#level-of-detail-successor-associa%C3%A7%C3%A3o-de-n%C3%ADveis-de-detalhe" alt="Sintaxe Gráfica: Sucessor do nível de detalhe">Sintaxe Gráfica: Associação de Níveis de Detalhe</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Pr%C3%A1tica" alt="Sintaxe Gráfica: Pratica">Sintaxe Gráfica: Prática</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas" alt="Sintaxe Gráfica: Diagramas">Sintaxe Gráfica: Diagramas</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões" alt="Sintaxe Gráfica: Cartões">Sintaxe Gráfica: Cartões</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)---Produto-de-Trabalho" alt="Produto de Trabalho">Produto de Trabalho</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Conten%C3%A7%C3%A3o-Alfa" alt="Contenção Alfa">Contenção Alfa</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Manifesto-do-Produto-de-Trabalho" alt="Manifesto do Produto de Trabalho">Manifesto do Produto de Trabalho</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-N%C3%ADvel-de-Detalhe" alt="Nível de detalhe">Nível de detalhe</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-N%C3%ADvel-de-Detalhe#level-of-detail-successor-associa%C3%A7%C3%A3o-de-n%C3%ADveis-de-detalhe" alt="Sucessor do nível de detalhe">Associação de Níveis de Detalhe</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Pr%C3%A1tica" alt="Pratica">Prática</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-2)-Diagramas" alt="Diagramas">Diagramas</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões" alt="Cartões">Cartões</a></li>
  </ul>
 
 ## Visão 3 : Atividades e Espaços de Atividades
  <ul>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Atividade">Sintaxe Gráfica: Atividade</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Espaço-de-Atividade">Sintaxe Gráfica: Espaços de Atividade</a></li>
-   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Associações-de-Atividades">Sintaxe Gráfica: Associações de Atividades</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Atividade">Atividade</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Espaço-de-Atividade">Espaços de Atividade</a></li>
+   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Associações-de-Atividades">Associações de Atividades</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Competência">Competências</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Nível-de-Competência">Níveis de Competências</a></li>
    <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Diagramas">Diagramas</a></li>
