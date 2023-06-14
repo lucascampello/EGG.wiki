@@ -64,7 +64,7 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Associações-de-Atividades">Associações de Atividades</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Competência">Competências</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Nível-de-Competência">Níveis de Competências</a></li>
-                  <li>Diagramas</li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Diagramas"> Diagramas</a></li>
                   <li>Cartões</li>
                   <ul>
                      <li>Atividades</li>
