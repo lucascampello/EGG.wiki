@@ -49,7 +49,7 @@ formando uma “escada”</li>
 Figura X: Exemplo de diagrama de Nível de Competência, para uma Competência específica com 5 níveis
 </p>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#visão-2--sub-alfas-e-produtos-de-trabalho"> :arrow_up_small: Voltar - Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3--atividades-e-espa%C3%A7os-de-atividades"> :arrow_up_small: Voltar - Sintaxe Gráfica</a>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-2)-Cartões"> ➡️ Sintaxe Gráfica - Cartões</a>
 ***
