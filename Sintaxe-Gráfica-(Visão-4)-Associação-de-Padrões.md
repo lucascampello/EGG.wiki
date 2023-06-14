@@ -21,6 +21,6 @@ O Padrão proprietário também pode opcionalmente ser visualizado conectando-o 
 </p>
 
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es"> :arrow_up_small:  Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es"> :arrow_up_small:  Visão 4: Padrões</a>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-4)-Diagramas"> ➡️ Diagrama </a>
