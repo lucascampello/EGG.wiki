@@ -13,5 +13,5 @@ Um Kernel é visualizado por um hexágono contendo uma roda dentada contendo o n
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Visão 1 : Alfas e Seus Estados</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas"> ➡️ Sintaxe Gráfica - Diagramas</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas"> ➡️ Diagramas</a>
 ***
