@@ -6,7 +6,7 @@ Em particular, as cartas são fáceis de manifestar como entidades físicas (imp
 
 <ul>
  <li><a href="">Definição de um Padrão</a></li>
- <li><a href="">Detalhe de um Padrão</a></li>
+ <li><a href="https://github.com/lucascampello/EGG/wiki/Cartões-de-Definição-de-Padrão">Detalhe de Padrão</a></li>
 </ul>
 
 <a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es"> :arrow_up_small: Visão 4 : Padrões </a>
