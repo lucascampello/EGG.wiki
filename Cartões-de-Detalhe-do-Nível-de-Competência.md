@@ -15,4 +15,4 @@ O seguinte é uma anatomia básica, embora variações sejam permitidas:
 
 <a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Cartões"> :arrow_up_small: Voltar aos Cartões</a>
 
-<a href=""> :arrow_up_small: Cartões do Espaço de Atividade</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Cartão%20de%20Detalhe%20de%20Competência"> :arrow_up_small: Cartão de Detalhe de Competência</a>
