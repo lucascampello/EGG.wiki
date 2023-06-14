@@ -22,7 +22,7 @@ Figura X: Diagrama de Associação de Estados
 </p>
 
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Sintaxe Gráfica</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados"> :arrow_up_small:  Visão 1 : Alfas e Seus Estados</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> ➡️ Sintaxe Gráfica - Cartões</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es"> ➡️ Cartões</a>
 ***
