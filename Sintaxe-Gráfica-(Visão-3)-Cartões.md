@@ -1,0 +1,18 @@
+### Cards (Cartões)
+
+Um cartão apresenta um resumo sucinto das coisas mais importantes que você precisa lembrar sobre um elemento. Em muitos casos, tudo o que um praticante precisa para ser capaz de aplicar um kernel ou uma prática é um conjunto de cartas correspondente.
+
+Em particular, as cartas são fáceis de manifestar como entidades físicas (imprima-as no papel), o que as torna muito práticas e naturais para os praticantes colocarem na mesa, brincarem e raciocinarem sobre; tudo com o objetivo de orientar os praticantes em sua maneira de trabalhar.
+
+<ul>
+ <li><a href="">Definição de Atividade</a></li>
+ <li><a href="">Espaço de Atividade</a></li>
+ <li><a href="">Definição de Competência</a></li>
+ <li><a href="">Detalhes do Nível de Competência</a></li>
+ <li><a href="">Detalhe da Competência</a></li>
+ <li><a href="">Detalhe da Atividade</a></li>
+ <li><a href="">Detalhe do Espaço de Atividade</a></li>
+</ul>
+
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-3--atividades-e-espa%C3%A7os-de-atividades"> :arrow_up_small: Voltar - Sintaxe Gráfica </a>
+***
