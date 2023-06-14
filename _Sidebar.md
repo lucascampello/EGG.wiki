@@ -65,7 +65,7 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Competência">Competências</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Nível-de-Competência">Níveis de Competências</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica-(Vis%C3%A3o-3)-Diagramas"> Diagramas</a></li>
-                  <li>Cartões</li>
+                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-3)-Cartões">Cartões</a></li>
              </ul>
              <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-4-padr%C3%B5es">Visão 4: Padrões</a></li>
              <ul>
