@@ -68,7 +68,14 @@
              </ul>
       </ul>
       <li><b><a href="Linguagem#sintaxe-textual">Sintaxe Textual</a></b> </li>   
-    </ul>
+      <ul>
+         <li><a href="Nota%C3%A7%C3%B5es">Notaçõs</a></li>
+         <li><a href="">Elementos Base</a></li>
+         <li><a href="">Grupos de Elemetos</a></li>
+         <li><a href="">Elemetos do Kernel</a></li>
+         <li><a href="">Elementos das Praticas</a></li>
+         <li><a href="">Elementos Auxiliares</a></li>
+     </ul>
     <li><a href="Exemplo-de-Modelagem">Exemplo de Modelagem</a> </li>
   </ol>
   <li> EGG </li>
