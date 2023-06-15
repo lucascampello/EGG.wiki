@@ -18,13 +18,12 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
       <li>Daily Scrum</li>
       <li>Revisão da Sprint</li>
       <li>Retrospectiva da Sprint</li>
-
   </ul>
   <li> Artefatos Scrum </li>
   <ul>
-      <li><font color="#444400">Backlog do Produto</font></li>
-      <li><font color="#9900FF">Backlog do Sprint</font></li>
-      <li><font color="#9900FF">Incremento</font></li>
+      <li>Backlog do Produto</li>
+      <li>Backlog do Sprint</li>
+      <li>Incremento</li>
   </ul>
 </ul>
 
@@ -64,6 +63,8 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 <b>} </b><br />
 </p>
 
+
+
 > INÍCIO DA MODELAGEM DA PRÁTICA SCRUM
 <p>
 <b>practice Scrum:</b><br/>
@@ -78,8 +79,8 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 <b>&nbsp; &nbsp; &nbsp; workProduct</b> Backlog da Sprint:</b><br />
 <b>&nbsp; &nbsp; &nbsp; workProduct</b> Incremento:</b><br />
 <b>&nbsp; &nbsp; &nbsp; type Role: "..."</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Product Owner:<br />
-<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Time de Desenvolvimento:<br />
-<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Scrum Master:<br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Product Owner: <br/>
+<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Time de Desenvolvimento: <br/>
+<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Scrum Master: <br/>
 <b>}</b> <br/>
 </p>
