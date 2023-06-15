@@ -51,6 +51,7 @@ Associação do Jogo:
 * _Cumpre > Requisitos_ - Os `Jogo` <b>cumpre</b> os `Requisitos`.
 
 **Equipe:** Grupo de pessoas responsáveis pelo desenvolvimento, manutenção, entrega ou suporte de um jogo.
+
 Associação da Equipe:
 
 * _Produz > Jogo_ - `Equipe` são os responsáveis por <b>produzir</b> o `Jogo`.
@@ -60,6 +61,7 @@ Associação da Equipe:
 * _Aplica > Método de Trabalho_ - A `Equipe` <b>aplica</b> um ou mais `Método de Trabalho` para atender suas demandas.
  
 **Trabalho:** Atividades que envolvem esforço mental ou físico realizados para atingir um resultado.
+
 Associação do Trabalho:
 
 * _Atualiza e Altera > Jogo_ - O `Trabalho` conduz as <b>atualizações e alterações</b> no estado do `Jogo`.
