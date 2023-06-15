@@ -39,8 +39,7 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 
 ### Sintaxe Textual
 
-<b>:: Base dos Elementos do Kernel Utilizados </b>
-
+> ELEMENTOS DO KERNEL INSTANCIADOS
 <p>
 <b>kernel ESSENCE_kernel:</b><br/>
 <b>&nbsp; &nbsp; &nbsp; "..."</b><br />
@@ -62,8 +61,7 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 <b>} </b><br />
 </p>
 
-<b>:: Início da Modelagem da Prática Scrum</b>
-
+> INÍCIO DA MODELAGEM DA PRÁTICA SCRUM
 <p>
 <b>practice Scrum:</b><br/>
 <b>&nbsp; &nbsp; &nbsp; "..."</b><br />
@@ -77,8 +75,8 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 <b>&nbsp; &nbsp; &nbsp; workProduct SprintBacklog:</b><br />
 <b>&nbsp; &nbsp; &nbsp; workProduct Increment:</b><br />
 <b>&nbsp; &nbsp; &nbsp; type Role: "..."</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern <Role> ProductOwner:</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern <Role> DevelopmentTeam:</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern <Role> ScrumMaster:</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role > ProductOwner:</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role > DevelopmentTeam:</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role > ScrumMaster:</b><br />
 <b>}</b> <br/>
 </p>
