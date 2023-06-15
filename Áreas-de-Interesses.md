@@ -8,7 +8,7 @@ interesse possui quais Alfas e Espaços de Atividade. Também adicionamos rótul
 cores.
 
 <p align="center">
-    <img src="assets/19650956/2854695e-f423-41d3-a001-66c8d606a1e0" alt="Áreas de Interesses" width="45%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/2854695e-f423-41d3-a001-66c8d606a1e0" alt="Áreas de Interesses" width="45%"> <br />
     <b>Figura 1: Áreas de Interesse</b>
 </p>
 
