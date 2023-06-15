@@ -2,7 +2,7 @@
   <li> Essence </li>
   <ol>
     <li>
-      <a href="Kernel"> KERNEL </a>
+      <a href="Kernel"><b>KERNEL</b></a>
         <ul>
          <li><a href="%C3%81reas-de-Interesses">Áreas de Interesse</a></li>
            <li><a href="Alfa">Alfas</a></li>
@@ -12,9 +12,9 @@
        </ul>
     </li>
     <li>
-      <a href="Linguagem"> LINGUAGEM </a>
+      <a href="Linguagem"><b>LINGUAGEM</b></a>
       <ul>
-          <li><b><a href="Linguagem#sintaxe-gr%C3%A1fica">Linguagem Visual</a></b></a>
+          <li><u><a href="Linguagem#sintaxe-gr%C3%A1fica">Sintaxe Visual</a></u></a>
           <ul>
               <li><a href="Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
                  <ul>
@@ -67,7 +67,7 @@
                   <li><a href="Sintaxe-Gráfica-(Visão-4)-Cartões">Cartões</a></li>
              </ul>
       </ul>
-      <li><b><a href="Linguagem#sintaxe-textual">Sintaxe Textual</a></b> </li>   
+      <li><u><a href="Linguagem#sintaxe-textual">Sintaxe Textual</a></u> </li>   
       <ul>
          <li><a href="Nota%C3%A7%C3%B5es">Notaçõs</a></li>
          <li><a href="">Elementos Base</a></li>
@@ -77,7 +77,7 @@
          <li><a href="">Elementos Auxiliares</a></li>
      </ul>
     </ul>
-    <li><a href="Exemplo-de-Modelagem">EXEMPLO DE MODELAGEM</a> </li>
+    <li><b><a href="Exemplo-de-Modelagem">EXEMPLO DE MODELAGEM</a></b></li>
   </ol>
   <li> EGG </li>
   <ol>
