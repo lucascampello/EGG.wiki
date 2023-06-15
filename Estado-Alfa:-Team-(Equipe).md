@@ -115,4 +115,4 @@
 
 <a href="Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
 
-<a href="Estado-Alfa/:-Work-(Trabalho)">➡️ Estados Alfa - Trabalho</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Work-(Trabalho)">➡️ Estados Alfa - Trabalho</a>
