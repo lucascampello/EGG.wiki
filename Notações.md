@@ -32,3 +32,5 @@ A seguinte notação é usada nesta subcláusula:
 </table>
 
 <a href="Linguagem#regras"> :arrow_up_small: Regras </a>
+
+<a href=""> ➡️ Elementos Base </a>
