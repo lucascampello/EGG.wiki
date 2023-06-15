@@ -26,6 +26,8 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
   </ul>
 </ul>
 
+<hr> 
+
 ### Sintaxe Gráfica
 
 <p align="center">
@@ -33,5 +35,50 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
  <b> Figura X: Prática Scrum e seus Alfas associados</b>
 </p>
 
-<hr>
+<hr> 
 
+### Sintaxe Textual
+
+<b>:: Base dos Elementos do Kernel Utilizados </b>
+
+<p>
+<b>kernel ESSENCE_kernel:</b><br/>
+<b>&nbsp; &nbsp; &nbsp; "..."</b><br />
+<b>owns {</b><br/>
+<b>&nbsp; &nbsp; &nbsp; alpha Work:</b><br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "...."</b><br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; with states {</b><br />
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; state someState { </b> <br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "..." </b> <br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</b> <br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } </b><br />
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; alpha Team:</b><br />
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "..."</b><br />
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; with states { </b><br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; state someLevel { </b> <br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "..." </b> <br/>
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</b> <br/>
+<b>&nbsp; &nbsp; &nbsp; } </b><br />
+<b>} </b><br />
+</p>
+
+<b>:: Início da Modelagem da Prática Scrum</b>
+
+<p>
+<b>practice Scrum:</b><br/>
+<b>&nbsp; &nbsp; &nbsp; "..."</b><br />
+<b>&nbsp; &nbsp; &nbsp; with objective "..." </b><br/>
+<b>owns {</b><br/>
+<b>&nbsp; &nbsp; &nbsp; ESSENCE_kernel.Work contains 1..N Sprint</b><br />
+<b>&nbsp; &nbsp; &nbsp; alpha Sprint:</b><br />
+<b>&nbsp; &nbsp; &nbsp; ESSENCE_kernel.Team contains 1 ScrumTeam</b><br />
+<b>&nbsp; &nbsp; &nbsp; alpha ScrumTeam:</b><br />
+<b>&nbsp; &nbsp; &nbsp; workProduct ProductBacklog:</b><br />
+<b>&nbsp; &nbsp; &nbsp; workProduct SprintBacklog:</b><br />
+<b>&nbsp; &nbsp; &nbsp; workProduct Increment:</b><br />
+<b>&nbsp; &nbsp; &nbsp; type Role: "..."</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern <Role> ProductOwner:</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern <Role> DevelopmentTeam:</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern <Role> ScrumMaster:</b><br />
+<b>}</b> <br/>
+</p>
