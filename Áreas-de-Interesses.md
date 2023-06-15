@@ -1,4 +1,4 @@
-## Areas of Concern (Áreas de Interesses)
+<b>Areas of Concern (Áreas de Interesses)</b>
 
 O Kernel é organizado em três áreas distintas de interesse, cada uma focando em um aspecto específico da engenharia de software.
 
