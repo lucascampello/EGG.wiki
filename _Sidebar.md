@@ -7,18 +7,18 @@
         <ul>
          <li><a href="%C3%81reas-de-Interesses">Áreas de Interesse</a></li>
            <li><a href="Alfa">Alfas</a></li>
-           <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#alpha-states-estados-alfas">Estados Alfas</a></li>
-           <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#activity-spaces-espa%C3%A7os-de-atividade">Espaço de Atividades</a></li>
-           <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#competencies-compet%C3%AAncias">Competências</a></li>
+           <li><a href="Estados-Alfa">Estados Alfas</a></li>
+           <li><a href="Espa%C3%A7os-de-Atividade">Espaço de Atividades</a></li>
+           <li><a href="Compet%C3%AAncias">Competências</a></li>
        </ul>
     </li>
     <li>
-      <a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> Linguagem </a>
+      <a href="Linguagem"> Linguagem </a>
       <ul>
-          <li><a href="https://github.com/lucascampello/EGG/wiki/Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
+          <li><a href="Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
              <ul>
-                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Alfa">Alfas</a></li>
-                  <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Estados">Estados</a></li>
+                  <li><a href="Sintaxe-Gr%C3%A1fica---Alfa">Alfas</a></li>
+                  <li><a href="Sintaxe-Gr%C3%A1fica---Estados">Estados</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Kernel">Kernel</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Diagramas">Diagramas</a></li>
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gr%C3%A1fica---Cart%C3%B5es">Cartões</a></li>
