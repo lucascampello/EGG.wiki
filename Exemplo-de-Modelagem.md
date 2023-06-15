@@ -2,8 +2,8 @@
  
  Entre as opções presentes na documentação escolhemos o Scrum pela sua ampla utilização, simplicidade de modelagem e possibilidade de ser aplicada, de mesmo exemplo, a partir da extensão do kernel modelado nesta pesquisa.
 
+<a href="Essence-Scrum">➡️ Scrum modelado com Essence</a>
 
 
-
-<a href="Essence"> :arrow_up_small: Voltar ao Essence </a>
+<a href="Essence"> :arrow_up_small: Essence </a>
 ***
