@@ -72,7 +72,7 @@ Associação do Trabalho:
 
 Associação do Método de Trabalho:
 
-* _Guia > Trabalho_ - `Método de Trabalho` <b>guia</b> (conduz) a forma de conduzir o `Trabalho`.
+* _Guia > Trabalho_ - `Método de Trabalho` <b>guia</b> (conduz) a realização do `Trabalho`.
 
 <a href="EGG"> :arrow_up_small: EGG </a>
 
