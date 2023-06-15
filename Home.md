@@ -9,7 +9,9 @@
  Desejo a todos uma boa leitura. Mas para garantir uma melhor experiência a seção seguinte apresenta algumas orientações para uma boa navegabilidade neste Wiki.
  
 ## Como Utilizar neste Wiki
- Todo o conteúdo apresentado encontra-se disposto no menu 
+ O Menu a direita apresenta a ordem hierarquica do conhecimento produzido, contudo para diminuir o número de níveis de hierarquia, alguns destes possuem outros subitens internamente omitidos no menu principal.
+
+ Para a melhor compreensão e navegabilidade alguns símbolos foram utilizados 
 
 
 ## Bons estudos
