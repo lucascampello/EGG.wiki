@@ -18,7 +18,7 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
       <li>Sprint Review</li>
       <li>Sprint Retrospective</li>
   </ul>
-  <li> Scrum artifacts </li>
+  <li> Artefatos Scrum </li>
   <ul>
       <li>Product Backlog</li>
       <li>Sprint Backlog</li>
