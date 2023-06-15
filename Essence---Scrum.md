@@ -25,3 +25,13 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
       <li>Increment</li>
   </ul>
 </ul>
+
+### Sintaxe Gráfica
+
+<p align="center">
+ <img src="https://github.com/lucascampello/EGG/assets/19650956/e322d0bc-fd48-40f2-a121-402879522d06" width="50%" alt="Prática Scrum e seus Alfas associados"> <br/>
+ <b> Figura X: Prática Scrum e seus Alfas associados</b>
+</p>
+
+<hr>
+
