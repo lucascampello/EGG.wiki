@@ -3,7 +3,7 @@
 O conjunto de espaços de atividades complementam os Alphas ao fornecer uma visão baseada em conjunto de atividades da engenharia de software. 
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/blob/main/Images/PNG/Espa%C3%A7os%20de%20Atividades.png" alt="Espaços de Atividade" width="70%"> <br />
+    <img src="https://github.com/lucascampello/EGG/blob/main/Images/PNG/Espa%C3%A7os%20de%20Atividades.png" alt="Espaços de Atividade" width="90%"> <br />
     <b>Figura 4: Espaços de Atividade</b>
 </p>
 Na área de interesse do cliente a equipe deve entender a oportunidade e envolver as partes interessadas:
