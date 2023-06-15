@@ -1,4 +1,4 @@
-## Activity Spaces (Espaços de Atividade)
+<b>Activity Spaces (Espaços de Atividade)</b>
 
 O conjunto de espaços de atividades complementam os Alphas ao fornecer uma visão baseada em atividades da engenharia de software. 
 
