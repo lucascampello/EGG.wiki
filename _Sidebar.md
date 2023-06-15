@@ -66,6 +66,6 @@
                   <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-4)-Cartões">Cartões</a></li>
              </ul>
       </ul>
-    <li> Exemplo de Modelagem </li>
+    <li><a href="https://github.com/lucascampello/EGG/wiki/Exemplo-de-Modelagem">Exemplo de Modelagem</a> </li>
   </ol>
 </ol>  
