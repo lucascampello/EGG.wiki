@@ -23,7 +23,7 @@
 
  Alguns temos do Essence foram traduzidos também, contudo quando apresentado em seu respectivo verbete o termo original também encontra-se para que haja a compreensão do termo adotado na documentação original.
 
- Por fim, toda a parte relacionada ao Essence não substitui de forma alguma o texto original, e em caso de dúvidas é amplamente recomendado retornar a <a href="https://www.omg.org/spec/Essence/1.2/PDF">especificação 1.2 do Essence homologada OMG</a>.
+ Por fim, toda a parte relacionada ao Essence não substitui de forma alguma o texto original, e em caso de dúvidas é amplamente recomendado retornar a <a href="https://www.omg.org/spec/Essence/1.2/PDF">especificação 1.2 do Essence</a> homologada pela OMG.
 
 ### Dito isto, bons estudos.
 
