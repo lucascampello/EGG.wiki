@@ -2,7 +2,7 @@
   <li> Essence </li>
   <ol>
     <li>
-      <a href="Kernel"> Kernel </a>
+      <a href="Kernel"> KERNEL </a>
         <ul>
          <li><a href="%C3%81reas-de-Interesses">Áreas de Interesse</a></li>
            <li><a href="Alfa">Alfas</a></li>
@@ -12,7 +12,7 @@
        </ul>
     </li>
     <li>
-      <a href="Linguagem"> Linguagem </a>
+      <a href="Linguagem"> LINGUAGEM </a>
       <ul>
           <li><b><a href="Linguagem#sintaxe-gr%C3%A1fica">Linguagem Visual</a></b></a>
           <ul>
@@ -76,7 +76,8 @@
          <li><a href="">Elementos das Praticas</a></li>
          <li><a href="">Elementos Auxiliares</a></li>
      </ul>
-    <li><a href="Exemplo-de-Modelagem">Exemplo de Modelagem</a> </li>
+    </ul>
+    <li><a href="Exemplo-de-Modelagem">EXEMPLO DE MODELAGEM</a> </li>
   </ol>
   <li> EGG </li>
   <ol>
