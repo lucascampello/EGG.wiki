@@ -80,10 +80,10 @@
     </ul>
     <li><a href="Exemplo-de-Modelagem"><b>EXEMPLO DE MODELAGEM</b></a></li>
   </ol>
-  <li> EGG </li>
+  <li> <a href="EGG">EGG</a> </li>
   <ol>
     <li>
-      <a href=""> <b>KERNEL</b> </a>
+      <a> <b>KERNEL</b> </a>
         <ul>
          <li><a href="">Áreas de Interesse</a></li>
            <li><a href="">Alfas</a></li>
