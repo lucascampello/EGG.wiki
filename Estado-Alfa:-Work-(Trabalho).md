@@ -135,4 +135,5 @@
   </tr>
 </table>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
+<a href="Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
+<a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Way-of-Work-(M%C3%A9todo-de-Trabalho)">➡️ Estado Alfa - Método de Trabalho</a>
