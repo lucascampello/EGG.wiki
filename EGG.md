@@ -10,3 +10,9 @@ ESCREVER!!!
    <li><a href="EGG-Espaco-Atividade">Espaço de Atividade</a></li>
    <li><a href="EGG-Competência">Competência</a></li>
 </ul>
+
+### Prática
+<a href=""> Modelagem do Scrum com EGG </a>
+
+
+<a href="Home"> 🔼 Página Inicial </a>
