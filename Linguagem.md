@@ -109,6 +109,32 @@ Patterns (Padrões) e Resources (Recursos) são conceitos genéricos que podem s
     <li><a href="https://github.com/lucascampello/EGG/wiki/Sintaxe-Gráfica-(Visão-4)-Cartões">Cartões</a></li>
   </ul>
 
+<hr>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Voltar ao Início do Tópico </a>
+# Sintaxe Textual
+
+Além da sintaxe gráfica há possibilidade de aliar ela a uma sintaxe textual para o Kernel e a Linguagem, descrevendo seu mapeamento de forma a validar a sintaxe abstrata anteriormente apresentadas. As regras da sintaxe textual são dadas no estilo BNF.
+
+A sintaxe textual não especifica nenhuma regra para manipulação de arquivos. Especificamente, assume que tudo a ser expresso usando esta sintaxe é escrito em um único arquivo. No entanto, as implementações do analisador podem incluir recursos para mesclar arquivos antes da análise, a fim de lidar com conteúdos que são divididos em vários arquivos.
+
+Referências entre elementos especificados na sintaxe textual podem ser feitas por meio de identificadores. Cada elemento que pode ser referenciado deve definir um identificador exclusivo. Todo elemento que deseja se referir a outro elemento pode usar esse identificador como referência. Os identificadores são exclusivos dentro da hierarquia de contenção. Usar um identificador fora da hierarquia de contenção requer prefixá-lo com os identificadores de seu(s) elemento(s) pai(s).
+
+## Regras
+<ul>
+   <li><a href="Notações">Notações</a></li>
+   <li><a href="">Elementos Base</a></li>
+   <li><a href="">Grupos de Elementos</a></li>
+   <li><a href="">Elementos do Kernel</a></li>
+   <li><a href="">Elementos das Praticas</a></li>
+   <li><a href="">Elementos Auxiliares</a></li>
+</ul>
+
+## Exemplos
+
+
+
+
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Regras </a>
 ***
+
+
