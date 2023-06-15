@@ -2,7 +2,7 @@ Com o propósito de estruturar as bases comuns da Engenharia de Software constit
 
 O Kernel é uma estrutura de prática esquelética, da qual muitas práticas diferentes podem ser usadas em conjunto com facilidade, podendo ser estendidos para uso em diversos domínios podendo ser adaptada conforme as regras de negócio a serem aplicadas.
 
-A linguagem Essence é formado por um conjunto de símbolos e textos que possuem sintaxe e semântica própria, os artefatos do Kernel utilizam estes para sua modelagem. Tanto o Kernel quanto a linguagem estão na sua <a href="https://www.omg.org/spec/Essence">versão 1.2</a> e encontra-se homologada e publicado na Object Managment Group (OMG).
+A linguagem Essence é formado por um conjunto de símbolos e textos que possuem sintaxe e semântica própria, os artefatos do Kernel utilizam estes para sua modelagem. Tanto o Kernel quanto a linguagem estão na sua <a href="https://www.omg.org/spec/Essence" target="_new">versão 1.2</a> e encontra-se homologada e publicado na Object Managment Group (OMG).
 
 Neste seção do Wiki iremos apresentar os elementos que compõem o Kernel, a sintaxe visual e textual da Linguagem e um exemplo da modelagem da metodologia Scrum, tendo todo este conhecimento com base na especificação acima referenciada.
 
