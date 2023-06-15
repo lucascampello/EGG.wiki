@@ -29,6 +29,6 @@
 
 <ul>
   <li><a href="Essence">Essence</a></li>
-  <li> EGG </li>
+  <li><a href="EGG">EGG</a> </li>
 </ul>
 
