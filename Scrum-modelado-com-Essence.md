@@ -43,17 +43,17 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 
 > ELEMENTOS DO KERNEL INSTANCIADOS
 <p>
-<b>kernel ESSENCE_kernel:</b><br/>
+<b>kernel &nbsp; ESSENCE_kernel:</b><br/>
 <b>&nbsp; &nbsp; &nbsp; "..."</b><br />
 <b>owns {</b><br/>
-<b>&nbsp; &nbsp; &nbsp; alpha Work:</b><br/>
+<b>&nbsp; &nbsp; &nbsp; alpha &nbsp; Work:</b><br/>
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "...."</b><br/>
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; with states {</b><br />
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; state someState { </b> <br/>
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "..." </b> <br/>
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</b> <br/>
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } </b><br />
-<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; alpha Team:</b><br />
+<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; alpha &nbsp; Team:</b><br />
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "..."</b><br />
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; with states { </b><br/>
 <b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; state someLevel { </b> <br/>
@@ -84,3 +84,5 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 <b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Scrum Master: <br/>
 <b>}</b> <br/>
 </p>
+
+<a href="Modelagem-Alphas"> ➡️ Alfas</a>
