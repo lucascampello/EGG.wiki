@@ -22,9 +22,9 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
   </ul>
   <li> Artefatos Scrum </li>
   <ul>
-      <li>Backlog do Produto</li>
-      <li>Backlog do Sprint</li>
-      <li>Incremento</li>
+      <li><font color="#444400">Backlog do Produto</font></li>
+      <li><font color="#9900FF">Backlog do Sprint</font></li>
+      <li><font color="#9900FF">Incremento</font></li>
   </ul>
 </ul>
 
@@ -39,7 +39,6 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
  <b> Figura X: Prática Scrum e seus Alfas associados</b>
 </p>
 
-<hr> 
 
 ### Sintaxe Textual
 
@@ -72,15 +71,15 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
 <b>&nbsp; &nbsp; &nbsp; with objective "..." </b><br/>
 <b>owns {</b><br/>
 <b>&nbsp; &nbsp; &nbsp; ESSENCE_kernel.Work contains 1..N Sprint</b><br />
-<b>&nbsp; &nbsp; &nbsp; alpha Sprint:</b><br />
+<b>&nbsp; &nbsp; &nbsp; alpha </b>Sprint:<br />
 <b>&nbsp; &nbsp; &nbsp; ESSENCE_kernel.Team contains 1 ScrumTeam</b><br />
-<b>&nbsp; &nbsp; &nbsp; alpha ScrumTeam:</b><br />
-<b>&nbsp; &nbsp; &nbsp; workProduct ProductBacklog:</b><br />
-<b>&nbsp; &nbsp; &nbsp; workProduct SprintBacklog:</b><br />
-<b>&nbsp; &nbsp; &nbsp; workProduct Increment:</b><br />
+<b>&nbsp; &nbsp; &nbsp; alpha </b>ScrumTeam:<br />
+<b>&nbsp; &nbsp; &nbsp; workProduct</b> Backlog do Produto:</b><br />
+<b>&nbsp; &nbsp; &nbsp; workProduct</b> Backlog da Sprint:</b><br />
+<b>&nbsp; &nbsp; &nbsp; workProduct</b> Incremento:</b><br />
 <b>&nbsp; &nbsp; &nbsp; type Role: "..."</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern < Role > ProductOwner:</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern < Role > DevelopmentTeam:</b><br />
-<b>&nbsp; &nbsp; &nbsp; pattern < Role > ScrumMaster:</b><br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Product Owner:<br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Time de Desenvolvimento:<br />
+<b>&nbsp; &nbsp; &nbsp; pattern < Role ></b> Scrum Master:<br />
 <b>}</b> <br/>
 </p>
