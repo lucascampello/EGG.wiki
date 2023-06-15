@@ -132,9 +132,4 @@ Referências entre elementos especificados na sintaxe textual podem ser feitas p
 ## Exemplos
 
 
-
-
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem">:arrow_up_small: Voltar ao Topo </a>
-***
-
-
+<a href="Essence">:arrow_up_small: Essence </a>
