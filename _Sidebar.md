@@ -5,8 +5,8 @@
     <li>
       <a href="https://github.com/lucascampello/EGG/wiki/Kernel"> Kernel </a>
         <ul>
-         <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#areas-of-concern-%C3%A1reas-de-interesses">Áreas de Interesse</a></li>
-           <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#alphas-alfas">Alfas</a></li>
+         <li><a href="%C3%81reas-de-Interesses">Áreas de Interesse</a></li>
+           <li><a href="Alfa">Alfas</a></li>
            <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#alpha-states-estados-alfas">Estados Alfas</a></li>
            <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#activity-spaces-espa%C3%A7os-de-atividade">Espaço de Atividades</a></li>
            <li><a href="https://github.com/lucascampello/EGG/wiki/Kernel#competencies-compet%C3%AAncias">Competências</a></li>
