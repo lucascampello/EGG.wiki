@@ -134,7 +134,7 @@ Referências entre elementos especificados na sintaxe textual podem ser feitas p
 
 
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Regras </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Linguagem">:arrow_up_small: Voltar ao Topo </a>
 ***
 
 
