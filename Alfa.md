@@ -1,4 +1,5 @@
-## Alphas (Alfas)
+**Alphas (Alfas)**
+
  Por definição o papel dos Alfas são: 
 
 1. Capturar os principais conceitos envolvidos na engenharia de software;
