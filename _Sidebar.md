@@ -77,12 +77,12 @@
          <li><a href="">Elementos Auxiliares</a></li>
      </ul>
     </ul>
-    <li><b><a href="Exemplo-de-Modelagem">EXEMPLO DE MODELAGEM</a></b></li>
+    <li><a href="Exemplo-de-Modelagem"><b>EXEMPLO DE MODELAGEM</b></a></li>
   </ol>
   <li> EGG </li>
   <ol>
     <li>
-      <a href=""> Kernel </a>
+      <a href=""> <b>KERNEL</b> </a>
         <ul>
          <li><a href="">Áreas de Interesse</a></li>
            <li><a href="">Alfas</a></li>
@@ -91,6 +91,6 @@
            <li><a href="">Competências</a></li>
        </ul>
     </li>
-    <li><a href="">Exemplo de Modelagem</a> </li>
+    <li><a href=""><b>EXEMPLO DE MODELAGEM</b></a> </li>
   </ol>
 </ol>  
