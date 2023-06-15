@@ -120,4 +120,4 @@
 
 <a href="Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Opportunity-(Oportunidades)"> ➡️ Espaços Alfa - Oportunidade </a>
+<a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Opportunity-(Oportunidades)"> ➡️ Estados Alfa - Oportunidade </a>
