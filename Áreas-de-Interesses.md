@@ -8,7 +8,7 @@ interesse possui quais Alfas e Espaços de Atividade. Também adicionamos rótul
 cores.
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/assets/19650956/2854695e-f423-41d3-a001-66c8d606a1e0" alt="Áreas de Interesses" width="45%"> <br />
+    <img src="assets/19650956/2854695e-f423-41d3-a001-66c8d606a1e0" alt="Áreas de Interesses" width="45%"> <br />
     <b>Figura 1: Áreas de Interesse</b>
 </p>
 
@@ -18,4 +18,6 @@ cores.
 
 **Endeavor (Esforços)**: Esta área de preocupação representa tudo relativo a equipe e a maneira como eles realizam seu trabalho.
 
-<a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+<a href="Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+
+<a href="Alfa"> ➡️ Alfas </a>
