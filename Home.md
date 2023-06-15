@@ -11,7 +11,13 @@
 ## Como Utilizar neste Wiki
  O Menu a direita apresenta a ordem hierarquica do conhecimento produzido, contudo para diminuir o número de níveis de hierarquia, alguns destes possuem outros subitens internamente omitidos no menu principal.
 
- Para a melhor compreensão e navegabilidade alguns símbolos foram utilizados 
+ Para a melhor compreensão e navegabilidade alguns símbolos foram utilizados:
+
+ 🔼  Símbolo destinado a voltar a página um nível acima na hierarquia.
+
+ ➡️  Símbolo destinado ao próximo conteúdo na sequência, útil para não necessitar recorrer ao menu para identificar próximo item a ser lido.
+ 
+ Estes símbolos são usados ao termino de um verbete do Wiki, contudo quando não há um próximo conteúdo na sequencia para a leitura, apenas é apresentado o ícone para voltar.
 
 
 ## Bons estudos
