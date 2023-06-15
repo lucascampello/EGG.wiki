@@ -44,5 +44,8 @@ Na área de interesse do esforço a equipe deve ser formada e desenvolver o trab
 * **Stop the Work** (Parar o trabalho): Encerrar o empreendimento de engenharia de software e entregar as responsabilidades da equipe.
 
 
-<a href="https://github.com/lucascampello/EGG/wiki/Kernel"> :arrow_up_small: Kernel </a>
+<a href="Kernel"> :arrow_up_small: Kernel </a>
+
+<a href="Compet%C3%AAncias"> ➡️ Competências </a>
+
 ***
