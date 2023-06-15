@@ -18,6 +18,6 @@ cores.
 
 **Endeavor (Esforços)**: Esta área de preocupação representa tudo relativo a equipe e a maneira como eles realizam seu trabalho.
 
-<a href="Kernel"> :arrow_up_small: Voltar ao Início do Tópico </a>
+<a href="Kernel"> :arrow_up_small: Kernel </a>
 
 <a href="Alfa"> ➡️ Alfas </a>
