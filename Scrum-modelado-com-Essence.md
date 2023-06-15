@@ -14,15 +14,18 @@ Os seguintes conceitos do Scrum foram identificados no <a href="http://scrumguid
   </ul>
   <li> Eventos Scrum </li>
   <ul> 
+      <li>O Sprint</li>
+      <li>Reunião de Planejamento do Sprint</li>
       <li>Daily Scrum</li>
-      <li>Sprint Review</li>
-      <li>Sprint Retrospective</li>
+      <li>Revisão da Sprint</li>
+      <li>Retrospectiva da Sprint</li>
+
   </ul>
   <li> Artefatos Scrum </li>
   <ul>
-      <li>Product Backlog</li>
-      <li>Sprint Backlog</li>
-      <li>Increment</li>
+      <li>Backlog do Produto</li>
+      <li>Backlog do Sprint</li>
+      <li>Incremento</li>
   </ul>
 </ul>
 
