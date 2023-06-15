@@ -31,4 +31,4 @@ A seguinte notação é usada nesta subcláusula:
   </tr>
 </table>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Linguagem"> :arrow_up_small: Regras </a>
+<a href="Linguagem#regras"> :arrow_up_small: Regras </a>
