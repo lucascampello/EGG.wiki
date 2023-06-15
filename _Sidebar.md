@@ -15,7 +15,7 @@
     <li>
       <a href="Linguagem"> Linguagem </a>
       <ul>
-          <li>Linguagem Visual </a>
+          <li><b><a href="Linguagem#sintaxe-gr%C3%A1fica">Linguagem Visual</a></b></a>
           <ul>
               <li><a href="Linguagem#vis%C3%A3o-1--alfas-e-seus-estados">Visão 1: Alfas e Seus Estados</a></li>
                  <ul>
@@ -68,7 +68,7 @@
                   <li><a href="Sintaxe-Gráfica-(Visão-4)-Cartões">Cartões</a></li>
              </ul>
       </ul>
-      <li> Sintaxe Textual</li>   
+      <li><b><a href="Linguagem#sintaxe-textual">Sintaxe Textual</a></b> </li>   
     </ul>
     <li><a href="Exemplo-de-Modelagem">Exemplo de Modelagem</a> </li>
   </ol>
