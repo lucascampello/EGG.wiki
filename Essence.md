@@ -11,3 +11,5 @@ Neste seção do Wiki iremos apresentar os elementos que compõem o Kernel, a si
   <li><a href="Linguagem">Linguagem</a></li>
   <li><a href="Exemplo-de-Modelagem">Exemplo da Aplicação do Essence</a></li>
 </ul>
+
+<a href="Home"> 🔼 Página Inicial </a>
