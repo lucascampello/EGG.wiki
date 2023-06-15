@@ -17,61 +17,60 @@ Cada um dos Alphas tem um pequeno conjunto de estados predefinidos que são usad
     <b>Figura 2: Alfas</b>
 </p>
 
-**Stakeholder (Parte Interessada):** São as pessoas, grupos ou organizações que afetam ou são afetados por um sistema de software.
+**Parte Interessada:** São as pessoas, grupos ou organizações que afetam ou são afetados pelo Jogo.
 
 Associação das Partes Interessadas:
 
-* _provide > Opportunity_ (Fornecer > Oportunidade) - As partes interessadas fornecem oportunidade.
+* _Identifica > Oportunidade_ - As `Partes Interessadas` <b>identificam</b> potenciais `Oportunidade` para um jogo.
 
-* _support > Team_ (Suporte > Equipe) - Equipe de suporte às partes interessadas.
+* _Apoia > Equipe_ - As `Partes Interessadas` fornecem recursos para dar <b>apoio</b> a `Equipe`.
 
-* _demand > Requirements_ (Demanda > Requisitos) - Os Stakeholders exigem Requisitos.
+* _Demanda > Requisitos_ - As `Partes Interessadas` <b>demandam</b> e fornecem `Requisitos`.
 
-* _use and consume > Software System_ (Usa e Consome > O Sistema) - As partes interessadas usam e consomem o sistema de software.
+* _Jogam > O Jogo_ - As `Partes Interessadas` <b>jogam</b> o `Jogo` em seus vários estados de produção.
 
 
-**Opportunity (Oportunidade):** Conjunto de circunstâncias que torna apropriado o desenvolvimento ou alteração de um sistema de software.
+**Oportunidade:** Conjunto de circunstâncias que torna apropriado o desenvolvimento ou alteração do jogo.
 
 Associação da Oportunidade:
 
-* _focuses > Requirements_ (Focos > Requisitos) - Oportunidade enfoca Requisitos.
+* _Moldam > Requisitos_ - `Oportunidade` <b>moldam</b> o conjunto dos `Requisitos`.
 
-**Requirements (Requisitos):** O que o sistema de software deve fazer para abordar a oportunidade e satisfazer os stakeholders.
+**Requisitos:** O que um jogo deve fazer para abordar a oportunidade e satisfazer as partes interessadas.
 
 Associação dos Requisitos:
 
-* _scopes and constrains > Work_ (escopos e restrições > Trabalho) - O escopo dos Requisitos e restringe o Trabalho.
+* _Norteiam > Trabalho_ - O `Requisitos` <b>norteiam</b> o `Trabalho` determinam seu escopo e restrições.
 
-**Software System (Sistema de Software):** Um sistema composto de software, hardware e dados que fornece seu valor principal pela execução do software.
+**Jogo:** Um jogo é composto do software, hardware e dados que fornece seu valor principal da sua execução.
 
-Associação do Sistema de Software:
+Associação do Jogo:
 
-* _helps to address > Opportunity_ (ajuda a abordar > Oportunidade) - O sistema de software ajuda a abordar a oportunidade.
+* _Consolida > Oportunidade_ - O `Jogo` torna <b>concreto</b> a `Oportunidade`.
 
-* _fulfills > Requirements_ (preenche > Requisitos) - Os Sistemas de Software atendem aos Requisitos.
+* _Cumpre > Requisitos_ - Os `Jogo` <b>cumpre</b> os `Requisitos`.
 
-**Team (Equipe):** Grupo de pessoas responsáveis pelo desenvolvimento, manutenção, entrega ou suporte de um sistema de software.
+**Equipe:** Grupo de pessoas responsáveis pelo desenvolvimento, manutenção, entrega ou suporte de um jogo.
 Associação da Equipe:
 
-* _produces > Software System_ (produz > Sistema de Software) - Equipe produz sistema de software.
+* _Produz > Jogo_ - `Equipe` são os responsáveis por <b>produzir</b> o `Jogo`.
 
-* _performs and plans > Work_ (executa e planeja > Trabalho) - A equipe executa e planeja o trabalho.
+* _Executa e Planeja > Trabalho_ - A `Equipe` <b>executa e planeja</b> cada etapa do `Trabalho`.
 
-* _applies > Way-of-Working_ (aplica > Método de Trabalho) - A equipe aplica o método de trabalho.
+* _Aplica > Método de Trabalho_ - A `Equipe` <b>aplica</b> um ou mais `Método de Trabalho` para atender suas demandas.
  
-**Work (Trabalho):** Atividades que envolvem esforço mental ou físico realizados para atingir um resultado.
+**Trabalho:** Atividades que envolvem esforço mental ou físico realizados para atingir um resultado.
 Associação do Trabalho:
 
-* _updates and changes > Software System_ (Atualiza e Muda > Sistema de Software) - Atualizações de trabalho e alterações no sistema de software.
+* _Atualiza e Altera > Jogo_ - O `Trabalho` conduz as <b>atualizações e alterações</b> no estado do `Jogo`.
 
-* _set up to address > Opportunity_ (Organiza > Oportunidade) - Trabalha para organizar a abordagem da oportunidade.
+* _Define > Oportunidade_ - O `Trabalha` organiza a abordagem da `Oportunidade`.
 
-
-**Way of Working (Método de Trabalho)**: O conjunto personalizado de práticas e ferramentas usadas por uma equipe para orientar e apoiar seu trabalho.
+**Método de Trabalho**: O conjunto personalizado de práticas e ferramentas usadas por uma equipe para orientar e apoiar seu trabalho.
 
 Associação do Método de Trabalho:
 
-* _guides > Work_ (Guia > Trabalho) - Método de Trabalho orienta o trabalho.
+* _Guia > Trabalho_ - `Método de Trabalho` <b>guia</b> (conduz) a forma de conduzir o `Trabalho`.
 
 <a href="EGG"> :arrow_up_small: EGG </a>
 
