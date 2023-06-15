@@ -1,4 +1,4 @@
-**Alphas (Alfas)**
+<b>Alphas (Alfas)</b>
 
  Por definição o papel dos Alfas são: 
 
