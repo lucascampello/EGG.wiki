@@ -1,4 +1,4 @@
-Nesta seção apresentamos a especificação do Kernel de Essence. Ele começa com uma visão geral do kernel como um todo e sua organização nas três áreas de interesse. Isso é seguido por uma descrição de cada área de interesse e seu conteúdo.
+Nesta seção apresentamos a especificação do Kernel Essence. Ele começa com uma visão geral do kernel como um todo e sua organização nas três áreas de interesse. Isso é seguido por uma descrição de cada área de interesse e seu conteúdo.
 
 O Kernel do Essence é um conjunto leve e simplificado de definições que captura a essência da engenharia de software eficaz e escalável de uma forma independente da prática.
 
