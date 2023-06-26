@@ -71,7 +71,7 @@
       <li><u><a href="Linguagem#sintaxe-textual">Sintaxe Textual</a></u> </li>   
       <ul>
          <li><a href="Nota%C3%A7%C3%B5es">Notações</a></li>
-         <li><a href="">Elementos Base</a></li>
+         <li><a href="Elemento-Base">Elementos Base</a></li>
          <li><a href="">Grupos de Elemetos</a></li>
          <li><a href="">Elemetos do Kernel</a></li>
          <li><a href="">Elementos das Praticas</a></li>
