@@ -35,3 +35,7 @@ Existem várias categorias de elementos, não necessariamente excluindo uns aos 
 
 &nbsp; &nbsp; &nbsp; &nbsp; <b>State | Level;</b>
 
+
+<a href="Linguagem#regras"> :arrow_up_small: Regras </a>
+
+<a href="Grupos-Elementos"> ➡️ Grupos de Elementos </a>
