@@ -33,7 +33,23 @@ Existem várias categorias de elementos, não necessariamente excluindo uns aos 
 
 <b>StateOrLevel:</b>
 
-&nbsp; &nbsp; &nbsp; &nbsp; <b>State | Level;</b>
+&nbsp; &nbsp; &nbsp; &nbsp; <b> State | Level;</b>
+
+<b>AlphaOrWorkProduct:</b>
+
+&nbsp; &nbsp; &nbsp; &nbsp; <b> Alpha | WorkProduct;</b>
+
+<b>AbstractActivity:</b>
+
+&nbsp; &nbsp; &nbsp; &nbsp; <b> Activity | ActivitySpace;</b>
+
+<b>PracticeContent:</b>
+
+&nbsp; &nbsp; &nbsp; &nbsp; <b> PracticeElement | Practice | PracticeAsset;</b>
+
+<b>MethodContent:</b>
+
+&nbsp; &nbsp; &nbsp; &nbsp; <b> Practice | ExtensionElement | MergeResolution;</b>
 
 
 <a href="Linguagem#regras"> :arrow_up_small: Regras </a>
