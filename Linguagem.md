@@ -122,7 +122,7 @@ Referências entre elementos especificados na sintaxe textual podem ser feitas p
 ## Regras
 <ul>
    <li><a href="Notações">Notações</a></li>
-   <li><a href="">Elementos Base</a></li>
+   <li><a href="Elemento-Base">Elementos Base</a></li>
    <li><a href="">Grupos de Elementos</a></li>
    <li><a href="">Elementos do Kernel</a></li>
    <li><a href="">Elementos das Praticas</a></li>
