@@ -5,8 +5,8 @@
 
 <table>
   <tr>
-    <td> <img src="https://github.com/lucascampello/EGG/assets/19650956/7cd984bc-8f9c-4983-afce-93b1fb1dcac5" witdh="5%"> </td>
-    <td> * **Reconhecimento**: As partes interessadas foram identificadas.</td>
+    <td witdh="30%"> <img src="https://github.com/lucascampello/EGG/assets/19650956/7cd984bc-8f9c-4983-afce-93b1fb1dcac5" witdh="50%"> </td>
+    <td witdh="70%"> <b>Reconhecimento</b>: As partes interessadas foram identificadas.</td>
   </tr>
 </table>
 
