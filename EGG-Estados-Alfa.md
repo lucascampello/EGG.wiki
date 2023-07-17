@@ -1,4 +1,4 @@
-<b>Alpha States (Estados Alfas)</b>
+<b>Alpha States (Estados Alfa)</b>
 
 Os estados alfas são divididos em dois cartões, um contendo os estados e outros cartões com uma lista de verificação para determinar cada uma das situações necessárias para definir a conclusão ou não daquele estado.
 
