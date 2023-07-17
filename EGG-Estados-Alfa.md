@@ -9,13 +9,13 @@ Estas listas de verificação predefinidas não servem apenas como um comportame
     <b>Figura 3: Estados Alfas</b>
 </p>
 <ul>
-  <li><a href=""> Estado Alfa - Partes Interessadas</a></li>
-  <li><a href=""> Estado Alfa - Oportunidade</a></li>
-  <li><a href=""> Estado Alfa - Requisitos</a></li>
-  <li><a href=""> Estado Alfa - Sistema de Software</a></li>
-  <li><a href=""> Estado Alfa - Equipe</a></li>
-  <li><a href=""> Estado Alfa - Trabalho</a></li>
-  <li><a href=""> Estado Alfa - Método de Trabalho</a></li>
+  <li><a href="EGG-Estado-Alfa-Parte-Interessada"> Estado Alfa - Partes Interessadas</a></li>
+  <li><a href="EGG-Estado-Alfa-Oportunidade"> Estado Alfa - Oportunidade</a></li>
+  <li><a href="EGG-Estado-Alfa-Requisitos"> Estado Alfa - Requisitos</a></li>
+  <li><a href="EGG-Estado-Alfa-Jogo"> Estado Alfa - Jogo</a></li>
+  <li><a href="EGG-Estado-Alfa-Equipe"> Estado Alfa - Equipe</a></li>
+  <li><a href="EGG-Estado-Alfa-Trabalho"> Estado Alfa - Trabalho</a></li>
+  <li><a href="EGG-Estado-Alfa-Metodo-Trabalho"> Estado Alfa - Método de Trabalho</a></li>
 </ul>
 
 <a href="EGG"> :arrow_up_small: EGG </a>
