@@ -42,7 +42,7 @@ Associação dos Requisitos:
 
 * _Norteiam > Trabalho_ - O `Requisitos` <b>norteiam</b> o `Trabalho` determinam seu escopo e restrições.
 
-**Jogo:** Um jogo é composto do software, hardware e dados que fornece seu valor principal da sua execução.
+**Jogo:** Conjunto de software, hardware e dados usados pela parte interessada. Representa a finalidade do projeto.
 
 Associação do Jogo:
 
