@@ -6,7 +6,7 @@
 <hr> 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/7cd984bc-8f9c-4983-afce-93b1fb1dcac5"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/7cd984bc-8f9c-4983-afce-93b1fb1dcac5" witdh="30%"> <br />
 <b>Reconhecimento</b>: As partes interessadas foram identificadas.</td>
 </p>
 
