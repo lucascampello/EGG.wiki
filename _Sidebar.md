@@ -85,9 +85,9 @@
     <li>
       <a> <b>KERNEL</b> </a>
         <ul>
-         <li><a href="">Áreas de Interesse</a></li>
-           <li><a href="">Alfas</a></li>
-           <li><a href="">Estados Alfas</a></li>
+         <li><a href="EGG-Area-Interesse">Áreas de Interesse</a></li>
+           <li><a href="EGG-Alfas">Alfas</a></li>
+           <li><a href="EGG-Estados-Alfas">Estados Alfas</a></li>
            <li><a href="">Espaço de Atividades</a></li>
            <li><a href="">Competências</a></li>
        </ul>
