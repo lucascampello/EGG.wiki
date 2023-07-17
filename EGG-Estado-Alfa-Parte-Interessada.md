@@ -141,27 +141,31 @@
   </tr>
 </table>
 
-
-
-
-* **Satisfied in Use (Satisfeito com o uso)**: O sistema atendeu ou superou as expectativas mínimas das partes interessadas.
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/7a672bed-16b5-4df0-b6b3-13ade54e6818"> <br />
+<b>Satisfação do Uso</b>: O sistema atendeu ou superou as expectativas mínimas das partes interessadas.
+</p>
 
 <table>
   <tr>
-    <td witdh=35%>Estado</td>
-    <td witdh=65%>Lista de Verificação</td>
+    <td witdh="35%"><b>Checklist</b></td>
+    <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Satisfeito com o uso</td>
-    <td> 
-       <ul>
-         <li>As partes interessadas estão usando o novo sistema e fornecendo feedback sobre suas experiências.</li>
-         <li>As partes interessadas confirmam que o novo sistema atende às suas expectativas.</li>
-       </ul>
-    </td>
+    <td>Feedback de Uso</td>
+    <td>Os grupos responsáveis pelos testes utilizam a etapa de desenvolvimento atual do jogo e fornecem feedbacks com suas experiências.</td>
+  </tr>
+  <tr>
+    <td>Expectativas - Parciais</td>
+    <td>Os grupos responsáveis pelos testes confirmam o atendimento de suas espectativas quanto ao andamento do jogo.</td>
+  </tr>  
+  <tr>
+    <td>Expectativas - Totais</td>
+    <td>Todos os grupos executam o teste e confirmam o atendimento de suas espectativas quanto as suas tarefas dentro do projeto.</td>
   </tr>
 </table>
 
-<a href="Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
 
-<a href="https://github.com/lucascampello/EGG/wiki/Estado-Alfa:-Opportunity-(Oportunidades)"> ➡️ Estados Alfa - Oportunidade </a>
+<a href="EGG-Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
+
+<a href="EGG-Estados-Alfa-Oportunidade"> ➡️ Estados Alfa - Oportunidade </a>
