@@ -3,12 +3,12 @@
   Figura 3.1: Estado Alfa das Partes Interessadas
 </p>
 
-<table>
-  <tr>
-    <td witdh="30%"> <img src="https://github.com/lucascampello/EGG/assets/19650956/7cd984bc-8f9c-4983-afce-93b1fb1dcac5" witdh="20%"> </td>
-    <td witdh="70%"> <b>Reconhecimento</b>: As partes interessadas foram identificadas.</td>
-  </tr>
-</table>
+<hr> 
+
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/7cd984bc-8f9c-4983-afce-93b1fb1dcac5" witdh="5%"> <br />
+<b>Reconhecimento</b>: As partes interessadas foram identificadas.</td>
+</p>
 
 <table>
   <tr>
