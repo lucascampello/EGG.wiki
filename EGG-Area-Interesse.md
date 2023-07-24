@@ -18,4 +18,4 @@ onde verde representa o <b>Jogador</b>, amarelo a <b>Jogo</b> solução e azul o
 
 <a href="EGG"> :arrow_up_small: Voltar ao EGG </a>
 
-<a href="Alfa"> ➡️ Alfas </a>
+<a href="EGG-Alfa"> ➡️ Alfas </a>
