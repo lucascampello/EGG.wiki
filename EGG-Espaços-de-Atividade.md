@@ -25,25 +25,34 @@ Na `Área de interesse` do <b>Jogo</b> a equipe deve desenvolver uma solução a
 
 * **Modelar Níveis o Jogo**: Criar ambientes de interação dentro do jogo e integração entre estes ambientes.
 
+* **Elaborar o Game Design do Jogo**:  Criar funcionalidades, mecânicas, dinâmica e estética do jogar e criar interações lúdicas.
 
+* **Prototipar o Jogo** : Projetar, criar, executar e avaliar protótipos para avaliar se os elementos que compõe roteiro, níveis e mecânicas estão de acordo com os requisitos atuais e a oportunidade.
 
-Elaborar o Game Design do Jogo * | Criar funcionalidades, mecânicas, dinâmica e estética do jogar e criar interações lúdicas.
-Prototipar o Jogo | Projetar, criar, executar e avaliar protótipos para avaliar se os elementos que compõe roteiro, níveis e mecânicas estão de acordo com os resquisitos atuais e a oportunidade.
-Desenhar e Modelar o Jogo | Elaborar elementos visuais (HUD, Sprites, Modelos 2D/3D, background, etc...)
-Programar o Jogo | Definir padrões de projetos e algoritmos para integrar os elementos sonoros, visuais e de roteiro do jogo.
-Sonorizar o Jogo | Elaborar elementos sonoros (música, vozes e efeitos sonoros) para o jogo.
-Testar o Jogo | Testar o jogo em seu estado atual, visando respeitar os requisitos e gerar novas oportuniades
-Refinar e Optimizar o Jogo | Últimos retoques para garantir performance e melhor polimento do protudo final
-Publicar o Jogo | Adicionar o jogo as plataformas de vendas e efetuar o marketing
-Preparar para fazer o Trabalho | Definir e tornar público as ferramentas, equipes, etapas a serem realizadas durante o trabalho.
-Coordenar as Atividades | Organizar a sequência de atividades a ser realizado pela equipe.
-Apoiar a Equipe | Ajude os membros da equipe a se ajudarem, colaborarem e melhorarem o método de trabalhar.
-Acompanhar o Progresso do Trabalho | Mensurar e avaliar o progresso feito pela equipe.
-Concluir o Trabalho | Encerrar o projeto do jogo e finalizar as responsabilidades das equipes.
+* **Desenhar e Modelar o Jogo** : Elaborar elementos visuais (HUD, Sprites, Modelos 2D/3D, background, etc...)
 
-<!--EndFragment-->
-</body>
-</html>
+* **Programar o Jogo** : Definir padrões de projetos e algoritmos para integrar os elementos sonoros, visuais e de roteiro do jogo.
+
+* **Sonorizar o Jogo** : Elaborar elementos sonoros (música, vozes e efeitos sonoros) para o jogo.
+
+* **Testar o Jogo** : Testar o jogo em seu estado atual, visando respeitar os requisitos e gerar novas oportuniades
+
+* **Refinar e Optimizar o Jogo** : Últimos retoques para garantir performance e melhor polimento do protudo final
+
+* **Publicar o Jogo** : Adicionar o jogo as plataformas de vendas e efetuar o marketing
+
+Na `Área de interesse` do <b>Esforço</b> a `equipe` deve conduzir os `trabalho` utilizando-se dos `métodos de trabalho` para atender os `requisitos` de forme eficiente:
+
+* **Preparar para fazer o Trabalho** : Definir e tornar público as ferramentas, equipes, etapas a serem realizadas durante o trabalho.
+
+* **Coordenar as Atividades** : Organizar a sequência de atividades a ser realizado pela equipe.
+
+* **Apoiar a Equipe** : Ajude os membros da equipe a se ajudarem, colaborarem e melhorarem o método de trabalhar.
+
+* **Acompanhar o Progresso do Trabalho** : Mensurar e avaliar o progresso feito pela equipe.
+
+* **Concluir o Trabalho** : Encerrar o projeto do jogo e finalizar as responsabilidades das equipes.
+
 
 <a href="EGG"> :arrow_up_small: EGG </a>
 ***
