@@ -1,7 +1,7 @@
 ESCREVER!!!
 
 
-### Kernel
+### Extensão do Kernel Essence para Modelagem de Projetos de Jogos Digitais (EgG)
 <ul>
    <li><a href="EGG-Area-Interesse">Área de Interesse</a></li>
    <li><a href="EGG-Alfas">Alfas</a></li>
