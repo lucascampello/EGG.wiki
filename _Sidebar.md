@@ -78,7 +78,9 @@
          <li><a href="">Elementos Auxiliares</a></li>
      </ul>
     </ul>
+<!--
     <li><a href="Exemplo-de-Modelagem"><b>EXEMPLO DE MODELAGEM</b></a></li>
+-->
   </ol>
   <li> <a href="EGG">EGG</a> </li>
   <ol>
@@ -92,6 +94,8 @@
            <li><a href="EGG-Competência">Competências</a></li>
        </ul>
     </li>
+<!--
     <li><a href=""><b>EXEMPLO DE MODELAGEM</b></a> </li>
+-->
   </ol>
 </ol>  
