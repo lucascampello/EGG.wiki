@@ -13,5 +13,5 @@
 
 <a href="EGG-Competência"> :arrow_up_small: Voltar as Competências </a>
 
-<a href="EGG-Nivel-Competencia-Escrita"> ➡️ Nível de Competência Escrita </a>
+<a href="EGG-Nivel-Competencia-Expertise"> ➡️ Nível de Competência em Expertise </a>
 ***
