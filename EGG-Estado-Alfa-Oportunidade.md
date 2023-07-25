@@ -166,4 +166,4 @@
 
 <a href="EGG-Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
 
-<a href="EGG-Estados-Alfa-Oportunidade"> ➡️ Estados Alfa - Oportunidade </a>
+<a href="EGG-Estado-Alfa-Jogo"> ➡️ Estados Alfa - Jogo </a>
