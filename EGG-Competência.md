@@ -37,7 +37,7 @@ Na `Área de Interesse` do <b>Esforço</b> temos algumas competências associada
 
 **Níveis de Competência**
 <ul>
-  <li><a href="EGG-Nivel-Competencia-Artística">Artístico</a></li>
+  <li><a href="EGG-Nivel-Competencia-Artística">Artística</a></li>
   <li><a href="EGG-Nivel-Competencia-Escrita">Escrita</a></li>
   <li><a href="EGG-Nivel-Competencia-Expertise">Expertise</a></li>
   <li><a href="EGG-Nivel-Competencia-Programação">Programação</a></li>
