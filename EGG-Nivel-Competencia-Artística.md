@@ -13,7 +13,7 @@ O conjunto de Espaços de Atividades complementam os Alphas ao fornecer uma vis�
 
 * **4- Profissional**: Experiente e capaz produzir e avaliar artes digitais. Apresenta em seu know-how artes utilizadas comercialmente em projetos de jogos digitais de destaque comercial.
 
-<a href="EGG"> :arrow_up_small: Voltar ao EGG </a>
+<a href="EGG-Competência"> :arrow_up_small: Voltar as Competências </a>
 
 <a href="EGG-Nivel-Competencia-Escrita"> ➡️ Nível de Competência Escrita </a>
 ***
