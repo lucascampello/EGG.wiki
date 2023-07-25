@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/c8121ffa-6f6a-4b21-bd09-1388bed40170" witdh="50%" alt="Estado Alfa das Partes Interessadas"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/f1f7354d-5dbe-4bb0-a6a8-56450e79f1d8" witdh="50%" alt="Estado Alfa das Partes Interessadas"> <br />
   Figura X: Estado Alfa das Partes Interessadas
 </p>
 
