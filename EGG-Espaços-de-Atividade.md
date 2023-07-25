@@ -54,5 +54,5 @@ Na `Área de interesse` do <b>Esforço</b> a `equipe` deve conduzir os `trabalho
 * **Concluir o Trabalho** : Encerrar o projeto do jogo e finalizar as responsabilidades das equipes.
 
 
-<a href="EGG"> :arrow_up_small: EGG </a>
+<a href="EGG"> :arrow_up_small: Voltar ao EGG </a>
 ***
