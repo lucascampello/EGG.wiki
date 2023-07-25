@@ -89,7 +89,7 @@
            <li><a href="EGG-Alfas">Alfas</a></li>
            <li><a href="EGG-Estados-Alfa">Estados Alfa</a></li>
            <li><a href="EGG-Espaços-de-Atividade">Espaço de Atividades</a></li>
-           <li><a href="">Competências</a></li>
+           <li><a href="EGG-Competência">Competências</a></li>
        </ul>
     </li>
     <li><a href=""><b>EXEMPLO DE MODELAGEM</b></a> </li>
