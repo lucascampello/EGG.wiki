@@ -1,12 +1,12 @@
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/c8121ffa-6f6a-4b21-bd09-1388bed40170" witdh="50%" alt="Estado Alfa das Partes Interessadas"> <br />
-  Figura X: Estado Alfa das Partes Interessadas
+<img src="https://github.com/lucascampello/EGG/assets/19650956/6773afd7-7245-467f-a855-8878574354fc" witdh="50%" alt="Estado Alfa Oportunidade"> <br />
+  Figura X: Estado Alfa Oportunidade
 </p>
 
 ***
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/1fd94901-d8bc-49bb-825a-8bf00ff4602e" witdh="30%"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/3e130edb-4e5e-4d03-a2d3-f46b6b1ba975"> <br />
 <b>Identifica</b>: A oportunidade é identificada e inicialmente explorada.
 </p>
 
@@ -34,7 +34,7 @@
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/b3a299d3-b84c-4197-b361-27dc3d242331"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/1290d746-1566-4545-a511-90e851fb8e12"> <br />
 <b>Desejo</b>: Estado de identificação do público alvo e seus desejos a serem inseridos na oportunidade.</p>
 
 
@@ -57,14 +57,15 @@
   </tr>
   <tr>
     <td>Aceito da Oportunidade</td>
-    <td>As partes interessadas aceitam o público alvo, as motivações do jogo com as dificuldades mapeadas.</td>
+    <td>As Partes Interessadas do projeto aprovam a inserção deste valor no projeto.</td>
   </tr>
 </table>
 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/d6c8618b-18ab-454d-9d7b-07f0c2e04bd0"> <br />
-<b>Envolvimento</b>: Os representantes das partes interessadas estão ativamente envolvidos no trabalho e no cumprimento de suas responsabilidades.</p>
+<img src="https://github.com/lucascampello/EGG/assets/19650956/2f68ae10-193c-4f4d-89db-f991c3e3028e"> <br />
+<b>Valor</b>: As partes interessadas identificam, compreendem e identificam o valor da oportunidade definida.</p>
+
 
 <table>
   <tr>
@@ -72,15 +73,15 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Auxílio a equipe</td>
-    <td>Os stakeholders auxiliam os grupos de acordo com as suas responsabilidades.</td>
+    <td>Identificar</td>
+    <td>Identificar o diferencial que possa distinguir o jogo dos concorrentes.</td>
   </tr>
   <tr>
-    <td>Tomada de decisão</td>
-    <td>Os stakeholders tomam suas decisões de acordo com suas atribuições e responsabilidades dentro do prazo proposto.</td>
+    <td>Compreender</td>
+    <td>Os critérios de sucesso para o valor deve ser compreendido pelas partes interessadas.</td>
   </tr>
   <tr>
-    <td>Opinião</td>
+    <td>Aceitar</td>
     <td>Oferecem feedback quanto as suas atividades, responsabilidades, prazos e modelo de colaboração.</td>
   </tr>
   <tr>
