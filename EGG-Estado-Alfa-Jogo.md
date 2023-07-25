@@ -45,8 +45,8 @@
 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/1290d746-1566-4545-a511-90e851fb8e12"> <br />
-<b>Desejo</b>: Estado de identificação do público alvo e seus desejos a serem inseridos na oportunidade.</p>
+<img src="https://github.com/lucascampello/EGG/assets/19650956/810e1748-4cb8-4669-9639-635817d98882"> <br />
+<b>Pre-Produção</b>: Estado de preparação das ações necessárias e seus riscos associados para elaboração do jogo.</p>
 
 
 <table>
@@ -55,28 +55,34 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <td>Tecnologias utilizáveis</td>
+    <td>Softwares, linguagens de programação, extensões de arquivos, características de áudio e imagem aceitáveis pela plataforma escolhida.</td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <td>Limitações</td>
+    <td>Limitações conhecidas pela plataforma escolhida.</td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <td>Decisão de projeto</td>
+    <td>Definidos as escolhas de tecnologias e as adequações ao projeto conforme as limitações da plataforma.</td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <td>Decisões de compras</td>
+    <td>As decisões de compra, construção e reutilização foram tomadas.</td>
+  </tr>
+  <tr>
+    <td>Principais riscos</td>
+    <td>Abordado os principais riscos do projeto na plataforma.</td>
+  </tr>
+  <tr>
+    <td>Documentação Ampliada</td>
+    <td>Novas definições, padrões e limitações foram documentadas.</td>
   </tr>
 </table>
 
-
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/2f68ae10-193c-4f4d-89db-f991c3e3028e"> <br />
-<b>Valor</b>: As partes interessadas identificam, compreendem e aceitam o valor da oportunidade definida.</p>
-
+<img src="https://github.com/lucascampello/EGG/assets/19650956/a30ce90d-a341-437f-9255-24d598d7670d"> <br />
+<b>Protótipo</b>: </p>
 
 <table>
   <tr>
@@ -84,27 +90,30 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Identificar</td>
-    <td>Identificar o diferencial que possa distinguir o jogo dos concorrentes.</td>
+    <td>Definido o Escopo</td>
+    <td>Definir finalidade do protótipo.</td>
   </tr>
   <tr>
-    <td>Compreender</td>
-    <td>Os critérios de sucesso para o valor deve ser compreendido pelas partes interessadas.</td>
+    <td>Desenvolvido</td>
+    <td>Produzido o esforço através da equipe para concluir o protótipo definido.</td>
   </tr>
   <tr>
-    <td>Aceitar</td>
-    <td>Oferecem feedback quanto as suas atividades, responsabilidades, prazos e modelo de colaboração.</td>
+    <td>Avaliado</td>
+    <td>Avaliado resultados do desenvolvimento e uso do protótipo.</td>
   </tr>
   <tr>
-    <td>Mudanças</td>
-    <td>Propõe mudanças na forma de trabalho e comunicação.</td>
+    <td>Corrigido Erros</td>
+    <td>Melhorar eventuais falhas do conceito do protótipo para não levar estes para versões do jogo.</td>
+  </tr>
+  <tr>
+    <td>Documentado Modificações</td>
+    <td>Ampliar documentação com as experiências</td>
   </tr>
 </table>
 
-
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/290eda4f-15c9-4a4d-bcae-7317b098b028"> <br />
-<b>Premissa</b>: Análise e consolidação da oportunidade.
+<img src="https://github.com/lucascampello/EGG/assets/19650956/5755381f-0ebb-4699-a04e-b844d3a0a59c"> <br />
+<b>Versão</b>: Etapa de avaliação de versão Alfa / Beta ou Gold do jogo.
 </p>
 
 <table>
@@ -113,26 +122,26 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Jogo proposto</td>
-    <td>Formalizar a proposta do jogo.</td>
+    <td>Construída</td>
+    <td>Versão do jogo do início ao fim construída.</td>
   </tr>
   <tr>
-    <td>Felicidade</td>
-    <td>As partes interessadas estão felizes com a proposta do jogo.</td>
+    <td>Testada</td>
+    <td>Analisado se a oportunidade e seus requisitos foram atendidos.</td>
   </tr>
   <tr>
-    <td>Riscos</td>
-    <td>Riscos gerenciáveis e não gerenciáveis associados ao projeto do jogo.</td>
+    <td>Documentada</td>
+    <td>Produzido documentos da versão, mensurando etapas, modificações produzidas dos trabalhos anteriores.</td>
   </tr>
   <tr>
-    <td>Compreensão da equipe</td>
-    <td>Todas Partes Interessadas estão cientes do que será o jogo, suas características e diferenciais, público alvo, fontes de renda e custos.</td>
+    <td>Versão Encerrada</td>
+    <td>Concluída a versão.</td>
   </tr>
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/66d57e8c-40c7-463e-aa87-2f433e02ba4b"> <br />
-<b>Solução</b>:  Estado de validação pre e pós desenvolvimento do projeto para validar a oportunidade.
+<img src="https://github.com/lucascampello/EGG/assets/19650956/f502d70f-c013-4e61-b750-361ac5339593"> <br />
+<b>Publicação</b>:  Estado de divulgação e disponibilização do produto final do projeto ao público alvo.
 </p>
 
 <table>
@@ -141,40 +150,51 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Vale a pena</td>
-    <td>As partes interessadas concordam que vale a pena desenvolver o jogo.</td>
-  </tr>
-  <tr>
-    <td>Satisfação</td>
-    <td>As partes interessadas estão satisfeitas com o jogo produzido.</td>
-  </tr>
-</table>
-
-<p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/7c224151-58cb-438c-8346-342e61e5e818"> <br />
-<b>Benefício</b>: Estado de retorno dos resultados obtidos pela oportunidade produzida no projeto do jogo.
-</p>
-
-<table>
-  <tr>
-    <td witdh="35%"><b>Checklist</b></td>
-    <td witdh="65%"><b>Descrição</b></td>
-  </tr>
-  <tr>
-    <td>Aceitação</td>
-    <td>O jogo teve boa recepção de crítica especializada e público geral.</td>
-  </tr>
-  <tr>
-    <td>ROI</td>
-    <td>O retorno financeiro garantiu a manutenção do projeto e expansão.</td>
+    <td>Promover campanha</td>
+    <td>Material publicitário para propagando do futuro jogo.</td>
   </tr>  
   <tr>
-    <td>Explorar PI</td>
-    <td>Estabeleceu oportunidade futura de continuidade da propriedade intelectual.</td>
+    <td>Alimentar redes sociais</td>
+    <td>Conduzidas campanhas de publicidade em redes sociais.</td>
+  </tr>
+  <tr>
+    <td>Preparação publicação</td>
+    <td>Encontrar modalidades de publicação do jogo condizentes com a plataforma desejada.</td>
+  </tr>  
+  <tr>
+    <td>Homologar publicação</td>
+    <td>Formalizar documentação para a publicação do jogo.</td>
+  </tr>
+  <tr>
+    <td>Publicar</td>
+    <td>Realizar a publicação do jogo nas plataformas de venda.</td>
   </tr>
 </table>
 
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/85b9768f-0ff6-46a1-a2f4-9e023fb02e84"> <br />
+<b>Descontinuidade</b>: Estado de parada e substituição do produto final.
+</p>
+
+<table>
+  <tr>
+    <td witdh="35%"><b>Checklist</b></td>
+    <td witdh="65%"><b>Descrição</b></td>
+  </tr>
+  <tr>
+    <td>Substituir</td>
+    <td>Produzir atualização, DLC ou nova versão do jogo.</td>
+  </tr>
+  <tr>
+    <td>Concluir suporte</td>
+    <td>Parar de atualizar, corrigir e oferecer feedback à comunidade de jogadores.</td>
+  </tr>
+  <tr>
+    <td>Interromper a venda</td>
+    <td>Parar de ofertar o jogo, seja pela impossibilidade técnica ou judicial para sua comercialização.</td>
+  </tr>
+</table>
 
 <a href="EGG-Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
 
-<a href="EGG-Estados-Alfa-Oportunidade"> ➡️ Estados Alfa - Oportunidade </a>
+<a href="EGG-Estado-Alfa-Requisitos"> ➡️ Estados Alfa - Requisitos </a>
