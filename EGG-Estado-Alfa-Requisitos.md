@@ -193,4 +193,4 @@
 
 <a href="EGG-Estados-Alfa"> :arrow_up_small: Estados Alfa</a>
 
-<a href="EGG-Estado-Alfa-Equipe"> ➡️ Estados Alfa - Equipe </a>
+<a href="EGG-Estado-Alfa-Jogo"> ➡️ Estados Alfa - Jogo </a>
