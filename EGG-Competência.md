@@ -7,7 +7,11 @@ O conjunto de Espaços de Atividades complementam os Alphas ao fornecer uma vis�
     <b>Figura X: Competências</b>
 </p>
 
+Na `Área de Interesse` do <b>Jogador</b> tempos a seguinte competência:
+
 * **Representar as Partes Interessadas**: Habilidade que encapsula a capacidade de reunir, comunicar e equilibrar as necessidades de outras partes interessadas e representam com precisão seus pontos de vista.
+
+Na `Área de Interesse` do <b>Jogo</b> temos a maior parte das competências associadas:
 
 * **Análise**: Habilidade de entender as partes interessadas e a oportunidade, relacionando as necessidades associadas e transformá-las em um conjunto de requisitos.
 
@@ -23,11 +27,22 @@ O conjunto de Espaços de Atividades complementam os Alphas ao fornecer uma vis�
 
 * **Teste**: Habilidade de elaborar e conduzir rotina de testes para avaliar as etapas do jogo condizem com os requisitos propostos.
 
-
+Na `Área de Interesse` do <b>Esforço</b> temos algumas competências associadas a equipe e gestão dela:
 
 * **Gerenciamento**: Habilidade de coordenar, planejar e acompanhar o trabalho realizado por uma equipe.
 
 * **Liderança**: Habilidade de inspirar e motivar um grupo de pessoas para alcançar uma conclusão bem-sucedida de seu trabalho e atingir seus objetivos.
+
+***
+
+**Níveis de Competência**
+<ul>
+  <li><a href="EGG-Nivel-Competencia-Artística">Artístico</a></li>
+  <li><a href="EGG-Nivel-Competencia-Escrita">Escrita</a></li>
+  <li><a href="EGG-Nivel-Competencia-Expertise">Expertise</a></li>
+  <li><a href="EGG-Nivel-Competencia-Programação">Programação</a></li>
+  <li><a href="EGG-Nivel-Competencia-Sonora">Sonora</a></li>
+</ul>
 
 <a href="EGG"> :arrow_up_small: Voltar ao EGG </a>
 ***
