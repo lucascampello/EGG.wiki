@@ -1,13 +1,13 @@
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/d12f4e02-8632-4e17-858e-d8217c4cc1d4" witdh="50%" alt="Estado Alfa Jogo"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/1ac4e9d1-74c2-4532-ac96-24c088f1348d" witdh="50%" alt="Estado Alfa Jogo"> <br />
   Figura X: Estado Alfa Jogo
 </p>
 
 ***
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/3e130edb-4e5e-4d03-a2d3-f46b6b1ba975"> <br />
-<b>Identifica</b>: A oportunidade é identificada e inicialmente explorada.
+<img src="https://github.com/lucascampello/EGG/assets/19650956/d42007de-ada9-423b-b89e-9953a9bc3b6e"> <br />
+<b>Conceito</b>: Defida as bases conceituais para elaboração do jogo.
 </p>
 
 <table>
@@ -16,22 +16,33 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Ideia do Jogo</td>
-    <td>Foi identificado a proposta de um jogo que pudesse estabelecer sucesso num objetivo proposto, seja mercadológico e/ou educacional.</td>
+    <td>Definição Conceitual</td>
+    <td>A partir da oportunidade define-se o conceito geral do jogo.</td>
   </tr>
   <tr>
-     <td>Refinar Oportunidade</td>
-     <td>Pelo menos uma das partes interessadas deseja investir esforço para entender melhor a oportunidade e o valor associado a desenvolvê-la.</td>
+     <td>Base do Roteiro</td>
+     <td>Um guia base de condução da narrativa esta produzido.</td>
   </tr>
   <tr>
-     <td>Partes Envolvidas</td>
-     <td>As outras partes interessadas que compartilham a oportunidade foram identificadas.</td>
+    <td>Plataforma Alvo</td>
+    <td>Identificado a plataforma alvo para o jogo.</td>
   </tr>
   <tr>
-     <td>Concorrentes</td>
-     <td>Estudar os jogos que possuam os mesmos perfil.</td>
+    <td>Estilo Definido</td>
+    <td>Escolhido modelo artístico para o jogo.</td>
+  </tr>
+  <tr>
+    <td>Mecânicas Estabelecidas</td>
+    <td>Estabelecido as mecânicas a serem utilizadas no jogo.</td>
+   </tr>
+  <tr>
+    <td>Documentação Iniciada</td>
+    <td>Documentado as bases fundamentais do jogo.</td>
   </tr>
 </table>
+
+
+
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/1290d746-1566-4545-a511-90e851fb8e12"> <br />
@@ -44,20 +55,20 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Identificar Potencial</td>
-    <td>Foi identificado o potencial perfil do consumidor.</td>
+    <td> </td>
+    <td> </td>
   </tr>
   <tr>
-    <td>Mapear Motivações</td>
-    <td>Foram estabelecidas as motivações dos jogadores alvo.</td>
+    <td> </td>
+    <td> </td>
   </tr>
   <tr>
-    <td>Dificuldades da Oportunidade</td>
-    <td>Mapeada as dificuldades da oportunidade com os desejos estabelecidos.</td>
+    <td> </td>
+    <td> </td>
   </tr>
   <tr>
-    <td>Aceito da Oportunidade</td>
-    <td>As Partes Interessadas do projeto aprovam a inserção deste valor no projeto.</td>
+    <td> </td>
+    <td> </td>
   </tr>
 </table>
 
