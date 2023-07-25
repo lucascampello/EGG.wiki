@@ -64,7 +64,7 @@
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/2f68ae10-193c-4f4d-89db-f991c3e3028e"> <br />
-<b>Valor</b>: As partes interessadas identificam, compreendem e identificam o valor da oportunidade definida.</p>
+<b>Valor</b>: As partes interessadas identificam, compreendem e aceitam o valor da oportunidade definida.</p>
 
 
 <table>
@@ -92,8 +92,8 @@
 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/f82c9f1d-8f6f-485d-a78b-d806f4aab30f"> <br />
-<b>De Acordo</b>: Os representantes das partes interessadas estão de acordo.
+<img src="https://github.com/lucascampello/EGG/assets/19650956/290eda4f-15c9-4a4d-bcae-7317b098b028"> <br />
+<b>Premissa</b>: Análise e consolidação da oportunidade.
 </p>
 
 <table>
@@ -102,26 +102,26 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Expectativas</td>
-    <td>Os stakeholders estão de acordo com as expectativas do novo jogo.</td>
+    <td>Jogo proposto</td>
+    <td>Formalizar a proposta do jogo.</td>
   </tr>
   <tr>
-    <td>Feliz</td>
-    <td>Os stakeholders são felizes da sua participação no projeto.</td>
+    <td>Felicidade</td>
+    <td>As partes interessadas estão felizes com a proposta do jogo.</td>
   </tr>
   <tr>
-    <td>Ciente da participação</td>
-    <td>Os stakeholders concordam com seu papel e percebem que sua opinião é aceita e respeitada.</td>
+    <td>Riscos</td>
+    <td>Riscos gerenciáveis e não gerenciáveis associados ao projeto do jogo.</td>
   </tr>
   <tr>
-    <td>Prioridade</td>
-    <td>Os stakeholders concordam com as prioridades previstas nas tarefas e ações do projeto.</td>
+    <td>Compreensão da equipe</td>
+    <td>Todas Partes Interessadas estão cientes do que será o jogo, suas características e diferenciais, público alvo, fontes de renda e custos.</td>
   </tr>
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/d658656c-73d2-4b99-964e-fbb762a91c78"> <br />
-<b>Implantação</b>: Estado de colaboração e feedback das atividades afim de concluir as etapas de desenvolvimento. 
+<img src="https://github.com/lucascampello/EGG/assets/19650956/66d57e8c-40c7-463e-aa87-2f433e02ba4b"> <br />
+<b>Solução</b>:  Estado de validação pre e pós desenvolvimento do projeto para validar a oportunidade.
 </p>
 
 <table>
@@ -130,26 +130,18 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Feedback do Andamento</td>
-    <td>Os representantes dos grupos fornecem feedback sobre o jogo a partir da perspectiva do seu grupo.</td>
+    <td>Vale a pena</td>
+    <td>As partes interessadas concordam que vale a pena desenvolver o jogo.</td>
   </tr>
   <tr>
-    <td>Feedback Cruzado</td>
-    <td>Os representantes dos grupos fornecem feedback sobre o jogo a partir do trabalho dos outros grupos.</td>
-  </tr>
-  <tr>
-    <td>Etapa do Jogo Pronta</td>
-    <td>Os representantes dos grupos informam a conclusão de suas responsabilidades dentro da etapa do jogo.</td>
-  </tr>
-  <tr>
-    <td>Jogo Pronto</td>
-    <td>Os representantes dos grupos informam a conclusão de todas as suas responsabilidades dentro do projeto do jogo.</td>
+    <td>Satisfação</td>
+    <td>As partes interessadas estão satisfeitas com o jogo produzido.</td>
   </tr>
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/7a672bed-16b5-4df0-b6b3-13ade54e6818"> <br />
-<b>Satisfação do Uso</b>: O sistema atendeu ou superou as expectativas mínimas das partes interessadas.
+<img src="https://github.com/lucascampello/EGG/assets/19650956/7c224151-58cb-438c-8346-342e61e5e818"> <br />
+<b>Benefício</b>: Estado de retorno dos resultados obtidos pela oportunidade produzida no projeto do jogo.
 </p>
 
 <table>
@@ -158,16 +150,16 @@
     <td witdh="65%"><b>Descrição</b></td>
   </tr>
   <tr>
-    <td>Feedback de Uso</td>
-    <td>Os grupos responsáveis pelos testes utilizam a etapa de desenvolvimento atual do jogo e fornecem feedbacks com suas experiências.</td>
+    <td>Aceitação</td>
+    <td>O jogo teve boa recepção de crítica especializada e público geral.</td>
   </tr>
   <tr>
-    <td>Expectativas - Parciais</td>
-    <td>Os grupos responsáveis pelos testes confirmam o atendimento de suas espectativas quanto ao andamento do jogo.</td>
+    <td>ROI</td>
+    <td>O retorno financeiro garantiu a manutenção do projeto e expansão.</td>
   </tr>  
   <tr>
-    <td>Expectativas - Totais</td>
-    <td>Todos os grupos executam o teste e confirmam o atendimento de suas espectativas quanto as suas tarefas dentro do projeto.</td>
+    <td>Explorar PI</td>
+    <td>Estabeleceu oportunidade futura de continuidade da propriedade intelectual.</td>
   </tr>
 </table>
 
