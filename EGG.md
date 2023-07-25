@@ -11,7 +11,7 @@ ESCREVER!!!
 </ul>
 
 ### Prática
-<a href=""> Modelagem do Scrum com EGG </a>
+**Modelagem do Scrum com EGG (Breve)** 
 
 
 <a href="Home"> 🔼 Página Inicial </a>
