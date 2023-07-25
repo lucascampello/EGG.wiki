@@ -88,7 +88,7 @@
          <li><a href="EGG-Area-Interesse">Áreas de Interesse</a></li>
            <li><a href="EGG-Alfas">Alfas</a></li>
            <li><a href="EGG-Estados-Alfa">Estados Alfa</a></li>
-           <li><a href="">Espaço de Atividades</a></li>
+           <li><a href="EGG-Espaços-de-Atividade">Espaço de Atividades</a></li>
            <li><a href="">Competências</a></li>
        </ul>
     </li>
