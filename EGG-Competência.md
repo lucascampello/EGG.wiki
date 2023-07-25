@@ -7,7 +7,27 @@ O conjunto de Espaços de Atividades complementam os Alphas ao fornecer uma vis�
     <b>Figura X: Competências</b>
 </p>
 
+* **Representar as Partes Interessadas**: Habilidade que encapsula a capacidade de reunir, comunicar e equilibrar as necessidades de outras partes interessadas e representam com precisão seus pontos de vista.
 
+* **Análise**: Habilidade de entender as partes interessadas e a oportunidade, relacionando as necessidades associadas e transformá-las em um conjunto de requisitos.
+
+* **Artística**: Habilidade artística de construir elementos visuais a serem utilizados no jogo e na sua divulgação.
+
+* **Desenvolvimento**: Habilidade técnica de construir e utilizar algoritmos para solucionar desafios na programação do jogo.
+
+* **Escrita**: Habilidade de elaborar elementos textuais para descrever organizadamente o roteiro, diálogos, personagens e cenários do jogo.
+
+* **Expertise**: Habilidade de compreesão e/ou utilização das técnicas e termos associados a projetos de jogos digitais.
+
+* **Sonora**: Habilidade técnica de compor, gravar, mixar e pós-produzir elementos sonoros para o jogo.
+
+* **Teste**: Habilidade de elaborar e conduzir rotina de testes para avaliar as etapas do jogo condizem com os requisitos propostos.
+
+
+
+* **Gerenciamento**: Habilidade de coordenar, planejar e acompanhar o trabalho realizado por uma equipe.
+
+* **Liderança**: Habilidade de inspirar e motivar um grupo de pessoas para alcançar uma conclusão bem-sucedida de seu trabalho e atingir seus objetivos.
 
 <a href="EGG"> :arrow_up_small: Voltar ao EGG </a>
 ***
