@@ -82,7 +82,7 @@
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/a30ce90d-a341-437f-9255-24d598d7670d"> <br />
-<b>Protótipo</b>: </p>
+<b>Protótipo</b>: Elaboração de uma fração do jogo a partir de um escopo e requisitos delimitados para posterior avaliação do resultado deste estado.</p>
 
 <table>
   <tr>
@@ -113,7 +113,7 @@
 
 <p align="center">
 <img src="https://github.com/lucascampello/EGG/assets/19650956/5755381f-0ebb-4699-a04e-b844d3a0a59c"> <br />
-<b>Versão</b>: Etapa de avaliação de versão Alfa / Beta ou Gold do jogo.
+<b>Versão</b>: Jogo completa com todos os elementos produzidos e testados mas em níveis de polidez e confiabilidade distinta.
 </p>
 
 <table>
