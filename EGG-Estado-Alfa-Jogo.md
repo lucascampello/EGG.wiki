@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/1ac4e9d1-74c2-4532-ac96-24c088f1348d" witdh="50%" alt="Estado Alfa Jogo"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/1ed06548-66ea-4252-b08c-d69323e5d5ef" witdh="50%" alt="Estado Alfa Jogo"> <br />
   Figura X: Estado Alfa Jogo
 </p>
 
