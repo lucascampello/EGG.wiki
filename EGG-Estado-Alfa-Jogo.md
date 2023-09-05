@@ -6,7 +6,7 @@
 ***
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/d42007de-ada9-423b-b89e-9953a9bc3b6e"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/8106b36e-7b56-42f5-a2c7-b957bf9ed9f0"> <br />
 <b>Conceito</b>: Defida as bases conceituais para elaboração do jogo.
 </p>
 
