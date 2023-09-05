@@ -108,7 +108,7 @@
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/5755381f-0ebb-4699-a04e-b844d3a0a59c"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/3a80c47e-2641-4152-bd7c-1ba489bfdf4c"> <br />
 <b>Versão</b>: Jogo completa com todos os elementos produzidos e testados mas em níveis de polidez e confiabilidade distinta.
 </p>
 
@@ -136,7 +136,7 @@
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/f502d70f-c013-4e61-b750-361ac5339593"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/9a8b1561-a400-4095-b5bd-c76106969dca"> <br />
 <b>Publicação</b>:  Estado de divulgação e disponibilização do produto final do projeto ao público alvo.
 </p>
 
@@ -167,8 +167,45 @@
   </tr>
 </table>
 
+
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/85b9768f-0ff6-46a1-a2f4-9e023fb02e84"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/8fe2283b-e886-4b9a-b222-f32ec4bd7a77"> <br />
+<b>Pós-Publicação</b>: Estado de refinamentos e correções de eventuais problemas identificados após o jogo estar disponível aos jogadores.
+</p>
+<table>
+  <tr>
+    <td witdh="35%"><b>Checklist</b></td>
+    <td witdh="65%"><b>Descrição</b></td>
+  </tr>
+  <tr>
+    <td>Identificar Erros</td>
+    <td>Identificar elementos que tenham comportamentos não previstos ou incorretos que possam causar prejuízo ao projeto.</td>
+  </tr>
+  <tr>
+    <td>Realizar Correções</td>
+    <td>Produzir correções nos objetos (códigos, artes, mecânicas, roteiro, etc) com erros no jogo.</td>
+  </tr>
+  <tr>
+    <td>Testar Erros</td>
+    <td>Testar todas as possibilidades de erros e situações que causariam o antigo erro para definir que a correção foi concluída.</td>
+  </tr>
+  <tr>
+    <td>Documentar Correções</td>
+    <td>Registar o aprendizado sobre a solução implantada para correção dos erros.</td>
+  </tr>
+  <tr>
+    <td>Re-Publicar</td>
+    <td>Realizar a publicação da versão corrigida do jogo nas plataformas de venda.</td>
+  </tr>
+  <tr>
+    <td>Divulgar Novidades</td>
+    <td>Registrar nos meios de comunicação (site, blogs, changelog, discord, redit, mídia especializada, redes sociais, etc) a nova versão e os benefícios dela.</td>
+  </tr>
+</table>
+
+
+<p align="center">
+<img src="https://github.com/lucascampello/EGG/assets/19650956/05868dbf-ed3f-4a11-b931-6713ab329d44"> <br />
 <b>Descontinuidade</b>: Estado de parada e substituição do produto final.
 </p>
 
