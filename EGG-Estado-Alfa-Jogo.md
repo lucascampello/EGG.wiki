@@ -41,7 +41,7 @@
 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/810e1748-4cb8-4669-9639-635817d98882"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/79953619-c809-45ae-9b5e-9d89288ddfe5"> <br />
 <b>Pre-Produção</b>: Estado de preparação das ações necessárias e seus riscos associados para elaboração do jogo.</p>
 
 
