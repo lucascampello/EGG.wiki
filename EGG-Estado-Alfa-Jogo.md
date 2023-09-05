@@ -24,10 +24,6 @@
      <td>Um guia base de condução da narrativa esta produzido.</td>
   </tr>
   <tr>
-    <td>Plataforma Alvo</td>
-    <td>Identificado a plataforma alvo para o jogo.</td>
-  </tr>
-  <tr>
     <td>Estilo Definido</td>
     <td>Escolhido modelo artístico para o jogo.</td>
   </tr>
