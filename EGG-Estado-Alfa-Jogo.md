@@ -169,7 +169,7 @@
 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/8fe2283b-e886-4b9a-b222-f32ec4bd7a77"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/149795ea-1ee5-4c19-aa48-3a3029d15b8f"> <br />
 <b>Pós-Publicação</b>: Estado de refinamentos e correções de eventuais problemas identificados após o jogo estar disponível aos jogadores.
 </p>
 <table>
@@ -192,6 +192,10 @@
   <tr>
     <td>Documentar Correções</td>
     <td>Registar o aprendizado sobre a solução implantada para correção dos erros.</td>
+  </tr>
+  <tr>
+    <td>Gerar Nova Versão</td>
+    <td>Efetuar o build da nova versão do jogo.</td>
   </tr>
   <tr>
     <td>Re-Publicar</td>
