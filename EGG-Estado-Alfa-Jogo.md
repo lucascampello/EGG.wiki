@@ -77,7 +77,7 @@
 </table>
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/a30ce90d-a341-437f-9255-24d598d7670d"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/e94cfb2d-20d2-41c8-9f94-44a1a2029a3e"> <br />
 <b>Protótipo</b>: Elaboração de uma fração do jogo a partir de um escopo e requisitos delimitados para posterior avaliação do resultado deste estado.</p>
 
 <table>
