@@ -13,7 +13,7 @@ Observe que os Alfas são agnósticos em relação às suas práticas e métodos
 Cada um dos Alphas tem um pequeno conjunto de estados predefinidos que são usados ao avaliar o progresso e a saúde do projeto. 
 Cada um dos Alphas tem um pequeno conjunto de estados predefinidos que são usados ao avaliar o progresso e a saúde do projeto. 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/blob/main/Images/PNG/Alphas.png" alt="Alphas (Alfas)" width="80%"> <br />
+    <img src="https://github.com/lucascampello/EGG/blob/main/Images/PNG/CorrecaoAlfa.png" alt="Alphas (Alfas)" width="80%"> <br />
     <b>Figura 2: Alfas</b>
 </p>
 
