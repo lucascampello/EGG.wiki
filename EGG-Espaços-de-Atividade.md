@@ -3,7 +3,7 @@
 O conjunto de Espaços de Atividades complementam os Alphas ao fornecer uma visão baseada em atividades da engenharia de software. 
 
 <p align="center">
-    <img src="https://github.com/lucascampello/EGG/blob/main/Images/PNG/Espa%C3%A7os%20de%20Atividades.png" alt="Espaços de Atividade" width="80%"> <br />
+    <img src="https://github.com/lucascampello/EGG/assets/19650956/7b34ddde-1015-4630-b4b4-e1c8e3c7b069" alt="Espaços de Atividade" width="80%"> <br />
     <b>Figura 4: Espaços de Atividade</b>
 </p>
 
