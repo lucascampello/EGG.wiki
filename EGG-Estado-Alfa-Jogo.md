@@ -169,7 +169,7 @@
 
 
 <p align="center">
-<img src="https://github.com/lucascampello/EGG/assets/19650956/149795ea-1ee5-4c19-aa48-3a3029d15b8f"> <br />
+<img src="https://github.com/lucascampello/EGG/assets/19650956/6c7b256f-19fe-42b2-8959-2d6eece82175"> <br />
 <b>Pós-Publicação</b>: Estado de refinamentos e correções de eventuais problemas identificados após o jogo estar disponível aos jogadores.
 </p>
 <table>
